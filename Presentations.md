@@ -24,3 +24,5 @@
 * Git
 * DRM Management for streaming services
 * JSTOR
+
+* and anything else you can think of and run by me!
