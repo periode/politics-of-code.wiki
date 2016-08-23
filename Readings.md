@@ -1,13 +1,13 @@
 Here is a list of all the required readings, by week:
 
-### Week 1
+### Week 1 - 08/30
 #### Introduction
 
 * [Electronic Civil Disobedience](http://pierredepaz.net/teaching/politics-of-code/readings/1-intro/ElectronicCivilDisobedience.pdf), CAE, Printed Matter, 1994.
 
 ---
 
-### Week 2
+### Week 2 - 09/06
 #### Public Space
 
 * [Code/Space: Software and the everyday life](http://pierredepaz.net/teaching/politics-of-code/readings/2-space/CodeSpace.pdf), R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
@@ -16,7 +16,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 3
+### Week 3 - 09/13
 #### Software Biases
 
 * [How Computer Systems Embody Values](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/HowComputersSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
@@ -26,7 +26,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 4
+### Week 4 - 09/20
 #### Modeling Society
 
 * [Modeling Civil Violence: An Agent-Based Computational Approach](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/ModelingCivilViolence.pdf),  J. Epstein, Proceedings of National Academy of Science, 2002.
@@ -36,7 +36,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 5
+### Week 5 - 09/27
 #### Government Control
 
 * Manufacturing Consent, E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
@@ -47,7 +47,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 6
+### Week 6 - 10/04
 #### Popular Organization
 
 * [Taking power through technology in the Arab Spring](http://www.aljazeera.com/indepth/opinion/2012/09/2012919115344299848.html), R. Srinivasan, Al-Jazeera, 2012 .
@@ -57,14 +57,14 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 7
+### Week 7 - 10/11
 #### Midterm Presentations
 
 * [Public and Counterpublics](http://pierredepaz.net/teaching/politics-of-code/readings/7-midterms/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
 
 ---
 
-### Week 8
+### Week 8 - 10/18
 #### Social Networks
 
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
@@ -74,7 +74,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 9
+### Week 9 - 11/01
 #### Self-Representation
 
 * Computer Power and Human Reason,  J. Weizenbaum, W. H. Freeman, 1976. Chap 4.
@@ -84,7 +84,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 10:
+### Week 10 - 11/08
 #### Economics - Labor
 
 * [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
@@ -94,7 +94,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 11
+### Week 11 - 11/15
 #### Economics - Ownership
 
 * [Discourse on The Origins of Inequality](http://pierredepaz.net/teaching/politics-of-code/readings/10-ownership/DiscourseOnInequality.pdf), J.-J. Rousseau, 1754.
@@ -103,7 +103,7 @@ Here is a list of all the required readings, by week:
 * [Ethereum, Freenet or Skynet?](https://blog.p2pfoundation.net/ethereum-freenet-or-skynet/2014/11/19), P. De Filippi, 2014.
 ---
 
-### Week 12
+### Week 12 - 11/22
 #### Ecology
 
 * [The Tragedy of the Commons](http://pierredepaz.net/teaching/politics-of-code/readings/12-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
@@ -113,7 +113,7 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 13
+### Week 13 - 11/29
 #### Expressive Code
 
 * Speaking Code: Coding as Aesthetic and Political Expression, G. Cox, MIT Press, 2012,  Chap. 2.
@@ -123,16 +123,14 @@ Here is a list of all the required readings, by week:
 
 ---
 
-### Week 14
+### Week 14 - 12/06
 #### User-testing
 
 * [Guidelines for User-Testing](http://thinkapps.com/blog/design/user-testing-guide/), D. Cengjia, thinkapps.com
 
 ---
 
-### Week 15
+### Week 15 - 12/13
 #### Final Presentation
 
-* (On Disobedience)[https://joi.ito.com/weblog/2016/03/21/on-disobedience.html], J. Ito, joi.ito.com, 2016
-
-* [User-testing Guide](http://thinkapps.com/blog/design/user-testing-guide/), thinkapps.com
+* (On Disobedience)[https://joi.ito.com/weblog/2016/03/21/on-disobedience.html], J. Ito, joi.ito.com, 2016.
