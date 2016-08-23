@@ -1,96 +1,98 @@
 Here is a list of all the required readings, by week:
 
-Week 1:
+### Week 1:
 
-Electronic Civil Disobedience, CAE, Printed Matter, 1994.
-
-
-Week 2:
-Code/Space: Software and the everyday life, R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
-The Practice of Everyday Life, Michel de Certeau, University of California Press, 2011, Chap. 7.
-The Public Sphere,  Jürgen Habermas, New German Critique, 1964.
-
-Week 3:
-
-How Computer Systems Embody Values, H. Nissenbaum, Computer, 2001. 
-[Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), J. Angwin, J. Larson, S. Mattu, L. Kirchner, ProPublica, 2016.
-Remediation, J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
-[Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
+* Electronic Civil Disobedience, CAE, Printed Matter, 1994.
 
 
-Week 4:
+### Week 2:
 
-Modeling Civil Violence: An Agent-Based Computational Approach,  J. Epstein, Proceedings of National Academy of Science, 2002.
-Games Of Empire: Global Capitalism and Video Games, N. Dyer-Witherford and G. de Peuter, University of Minnesota Press, 2009, Introduction.
-Dumb People, Smart Objects: The Sims and the Distributed Self, J. Tirrell, Phi- losophy of Computer Games, 2012
-The Rhetoric of Videogames, I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
-
-
-Week 5:
-
-Manufacturing Consent, E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
-[Fighting ISIS Online](https://www.technologyreview.com/s/541801/fighting-isis-online/), D. Talbot, The Technology Review, 2015. 
-Protocol: Control After Decentralization, A. Galloway, MIT Press, 2010, Introduction.
-Discipline and Punish, M. Foucault, Random House, 1975, Introduction.
+* Code/Space: Software and the everyday life, R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
+* The Practice of Everyday Life, Michel de Certeau, University of California Press, 2011, Chap. 7.
+* The Public Sphere,  Jürgen Habermas, New German Critique, 1964.
 
 
-Week 6:
+### Week 3:
 
-Taking power through technology in the Arab Spring, R. Srinivasan, Al-Jazeera, 2012 .
+* How Computer Systems Embody Values, H. Nissenbaum, Computer, 2001. 
+* [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), J. Angwin, J. Larson, S. Mattu, L. Kirchner, ProPublica, 2016.
+* Remediation, J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
+* [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
+
+
+### Week 4:
+
+* Modeling Civil Violence: An Agent-Based Computational Approach,  J. Epstein, Proceedings of National Academy of Science, 2002.
+* Games Of Empire: Global Capitalism and Video Games, N. Dyer-Witherford and G. de Peuter, University of Minnesota Press, 2009, Introduction.
+* Dumb People, Smart Objects: The Sims and the Distributed Self, J. Tirrell, Phi- losophy of Computer Games, 2012
+* The Rhetoric of Videogames, I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
+
+
+### Week 5:
+
+* Manufacturing Consent, E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
+* [Fighting ISIS Online](https://www.technologyreview.com/s/541801/fighting-isis-online/), D. Talbot, The Technology Review, 2015. 
+* Protocol: Control After Decentralization, A. Galloway, MIT Press, 2010, Introduction.
+* Discipline and Punish, M. Foucault, Random House, 1975, Introduction.
+
+
+### Week 6:
+
+* Taking power through technology in the Arab Spring, R. Srinivasan, Al-Jazeera, 2012 .
 [Who Runs The Streets of New Orleans](http://www.nytimes.com/2015/08/02/magazine/who-runs-the-streets-of-new-orleans.html), D. Amsden, NY Times, 2015
-Beyond The Hashtag, D. Freelon, C. D. McIlwain, M. D. Clark, CMSI, 2016 
-Reverse Engineering Chinese Censorship, G. King, J. Pants, M. Roberts, Science, 2014
+* Beyond The Hashtag, D. Freelon, C. D. McIlwain, M. D. Clark, CMSI, 2016 
+* Reverse Engineering Chinese Censorship, G. King, J. Pants, M. Roberts, Science, 2014
 
 
-Week 7:
+### Week 7:
 
-Public and Counterpublics, M. Warner, Quarterly Journal Of Speech 88, 2002.
-
-
-Week 8:
-
-[Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
- [Timeline Algorithms](http://inessential.com/2014/09/16/timeline_algorithms), B. Simmons, inessential.com 
-The Majority Illusion in Social Networks, K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
+* Public and Counterpublics, M. Warner, Quarterly Journal Of Speech 88, 2002.
 
 
-Week 9:
+### Week 8:
 
-Computer Power and Human Reason,  J. Weizenbaum, W. H. Freeman, 1976. Chap 4.
- Objects of Intense Feeling,  A. O’Connell, Computational Culture, 2013
-Singles In America: Data representation of romantic lives, match.com, 2016
-Missing Masses, B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
-
-
-Week 10:
-
-Uber’s Drivers: Information Asymmetries and Control in Dynamic Work, A. Rosenblat, Data & Society, 2015 The Ladies Vanish,  S. Wen, The New Inquiry, 2014.
-Designs For A New World, M. Wark, e-flux, http://www.e-flux.com/journal/designs-for-a-new-world/
-The Managed Heart: Commercialization of Human Feeling, A. R. Hoschild, University of California Press, 2012
+* [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
+*  [Timeline Algorithms](http://inessential.com/2014/09/16/timeline_algorithms), B. Simmons, inessential.com 
+* The Majority Illusion in Social Networks, K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
 
 
+### Week 9:
 
-Week 11:
-
-Commons-based Peer Production and Virtue, Y. Bencher, H. Nissenbaum, Jour- nal Of Political Philosophy, 2006. 
-RoboCorp, D. Z. Morris, Aeon, 2015 
-Ethereum is the Forefront of Digital Currency, F. Ehrsam, 2016
-
-
-Week 12:
-
-An empirical study of practitioners' perspectives on green software engineering, ICSE, 2016
-What Can A Technologist Do About Climate Change?, worrydream.com
+* Computer Power and Human Reason,  J. Weizenbaum, W. H. Freeman, 1976. Chap 4.
+ * Objects of Intense Feeling,  A. O’Connell, Computational Culture, 2013
+* Singles In America: Data representation of romantic lives, match.com, 2016
+* Missing Masses, B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
 
 
-Week 13:
+### Week 10:
 
-Speaking Code: Coding as Aesthetic and Political Expression, G. Cox, MIT Press, 2012,  Chap. 2.
-Null Programs and the Uninscribed, D. Temkin, esoteric.codes, 2015.
-Protected Mode, F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
-Human And Machine Sign Systems, W. Piez, Proceedings of Extreme Markup Languages, 2002.
+* Uber’s Drivers: Information Asymmetries and Control in Dynamic Work, A. Rosenblat, Data & Society, 2015 
+* The Ladies Vanish,  S. Wen, The New Inquiry, 2014.
+* Designs For A New World, M. Wark, e-flux, http://www.e-flux.com/journal/designs-for-a-new-world/
+* The Managed Heart: Commercialization of Human Feeling, A. R. Hoschild, University of California Press, 2012
 
 
-Week 14:
+### Week 11:
 
-User-testing Guide, http://thinkapps.com/blog/design/user-testing-guide/
+* Commons-based Peer Production and Virtue, Y. Bencher, H. Nissenbaum, Jour- nal Of Political Philosophy, 2006. 
+* RoboCorp, D. Z. Morris, Aeon, 2015 
+* Ethereum is the Forefront of Digital Currency, F. Ehrsam, 2016
+
+
+### Week 12:
+
+* An empirical study of practitioners' perspectives on green software engineering, ICSE, 2016
+* What Can A Technologist Do About Climate Change?, worrydream.com
+
+
+### Week 13:
+
+* Speaking Code: Coding as Aesthetic and Political Expression, G. Cox, MIT Press, 2012,  Chap. 2.
+* Null Programs and the Uninscribed, D. Temkin, esoteric.codes, 2015.
+* Protected Mode, F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
+* Human And Machine Sign Systems, W. Piez, Proceedings of Extreme Markup Languages, 2002.
+
+
+### Week 14:
+
+* User-testing Guide, http://thinkapps.com/blog/design/user-testing-guide/
