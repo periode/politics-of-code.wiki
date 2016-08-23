@@ -37,7 +37,7 @@
 ### Week 5 - 09/27
 #### Government Control
 
-* Manufacturing Consent, E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
+* [Manufacturing Consent: The Political Economy Of The Mass Media](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
 * [Fighting ISIS Online](https://www.technologyreview.com/s/541801/fighting-isis-online/), D. Talbot, The Technology Review, 2015. 
 * [Protocol: Control After Decentralization](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ProtocolPower.pdf), A. Galloway, MIT Press, 2010, Introduction.
 * [Discipline and Punish](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/DisciplineFoucault.pdf), M. Foucault, Random House, 1975.
@@ -114,7 +114,7 @@
 ### Week 13 - 11/29
 #### Expressive Code
 
-* Speaking Code: Coding as Aesthetic and Political Expression, G. Cox, MIT Press, 2012,  Chap. 2.
+* [Speaking Code: Coding as Aesthetic and Political Expression](http://pierredepaz.net/teaching/politics-of-code/readings/13-expressive/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
 * [Null Programs and the Uninscribed](http://esoteric.codes/post/125932746558/null-programs-and-the-uninscribed), D. Temkin, esoteric.codes, 2015.
 * [Protected Mode](http://pierredepaz.net/teaching/politics-of-code/readings/13-expressive/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
 * [Human And Machine Sign Systems](http://conferences.idealliance.org/extreme/html/2002/Piez01/EML2002Piez01.html), W. Piez, Proceedings of Extreme Markup Languages, 2002.
