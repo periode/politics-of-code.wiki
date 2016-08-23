@@ -3,23 +3,23 @@ Here is a list of all the required readings, by week:
 ### Week 1
 #### Introduction
 
-* Electronic Civil Disobedience, CAE, Printed Matter, 1994.
+* [Electronic Civil Disobedience](http://pierredepaz.net/teaching/politics-of-code/readings/1-intro/ElectronicCivilDisobedience.pdf), CAE, Printed Matter, 1994.
 
 ---
 
 ### Week 2
 #### Public Space
 
-* Code/Space: Software and the everyday life, R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
-* The Practice of Everyday Life, Michel de Certeau, University of California Press, 2011, Chap. 7.
-* The Public Sphere,  Jürgen Habermas, New German Critique, 1964.
+* [Code/Space: Software and the everyday life](http://pierredepaz.net/teaching/politics-of-code/readings/2-space/CodeSpace.pdf), R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
+* [The Practice of Everyday Life](http://pierredepaz.net/teaching/politics-of-code/readings/2-space/ThePracticeOfEverydayLife.pdf), Michel de Certeau, University of California Press, 2011, Chap. 7.
+* [The Public Sphere](http://pierredepaz.net/teaching/politics-of-code/readings/2-space/ThePublicSphere.pdf),  Jürgen Habermas, New German Critique, 1964.
 
 ---
 
 ### Week 3
 #### Software Biases
 
-* How Computer Systems Embody Values, H. Nissenbaum, Computer, 2001. 
+* [How Computer Systems Embody Values](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/HowComputersSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
 * [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), J. Angwin, J. Larson, S. Mattu, L. Kirchner, ProPublica, 2016.
 * Remediation, J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
 * [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
@@ -29,10 +29,10 @@ Here is a list of all the required readings, by week:
 ### Week 4
 #### Modeling Society
 
-* Modeling Civil Violence: An Agent-Based Computational Approach,  J. Epstein, Proceedings of National Academy of Science, 2002.
-* Games Of Empire: Global Capitalism and Video Games, N. Dyer-Witherford and G. de Peuter, University of Minnesota Press, 2009, Introduction.
-* Dumb People, Smart Objects: The Sims and the Distributed Self, J. Tirrell, Phi- losophy of Computer Games, 2012
-* The Rhetoric of Videogames, I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
+* [Modeling Civil Violence: An Agent-Based Computational Approach](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/ModelingCivilViolence.pdf),  J. Epstein, Proceedings of National Academy of Science, 2002.
+* [Games Of Empire: Global Capitalism and Video Games](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/GamesOfEmpire.pdf), N. Dyer-Witherford and G. de Peuter, University of Minnesota Press, 2009, Introduction.
+* [Dumb People, Smart Objects: The Sims and the Distributed Self](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/DumbPeopleSmartObjects.pdf), J. Tirrell, Phi- losophy of Computer Games, 2012
+* [The Rhetoric of Videogames](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
 
 ---
 
@@ -41,8 +41,8 @@ Here is a list of all the required readings, by week:
 
 * Manufacturing Consent, E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
 * [Fighting ISIS Online](https://www.technologyreview.com/s/541801/fighting-isis-online/), D. Talbot, The Technology Review, 2015. 
-* Protocol: Control After Decentralization, A. Galloway, MIT Press, 2010, Introduction.
-* Discipline and Punish, M. Foucault, Random House, 1975, Introduction.
+* [Protocol: Control After Decentralization](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ProtocolPower.pdf), A. Galloway, MIT Press, 2010, Introduction.
+* [Discipline and Punish](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/DisciplineFoucault.pdf), M. Foucault, Random House, 1975.
 * [How Soylent and Oculus Could Fix The Prison System (A Thought Experiment)](http://maneatingrobot.com/96/prison-reform-via-soylent-and-oculus/), S. Snow, maneatingrobot.com, 2015
 
 ---
@@ -52,15 +52,15 @@ Here is a list of all the required readings, by week:
 
 * [Taking power through technology in the Arab Spring](http://www.aljazeera.com/indepth/opinion/2012/09/2012919115344299848.html), R. Srinivasan, Al-Jazeera, 2012 .
 * [Who Runs The Streets of New Orleans](http://www.nytimes.com/2015/08/02/magazine/who-runs-the-streets-of-new-orleans.html), D. Amsden, NY Times, 2015
-* Beyond The Hashtag, D. Freelon, C. D. McIlwain, M. D. Clark, CMSI, 2016 
-* Reverse Engineering Chinese Censorship, G. King, J. Pants, M. Roberts, Science, 2014
+* [Beyond The Hashtag](http://pierredepaz.net/teaching/politics-of-code/readings/6-people/BeyondTheHashtags.pdf), D. Freelon, C. D. McIlwain, M. D. Clark, CMSI, 2016 
+* [Reverse Engineering Chinese Censorship](http://pierredepaz.net/teaching/politics-of-code/readings/6-people/ReverseEngineeringChineseCensorship.pdf), G. King, J. Pants, M. Roberts, Science, 2014.
 
 ---
 
 ### Week 7
 #### Midterm Presentations
 
-* Public and Counterpublics, M. Warner, Quarterly Journal Of Speech 88, 2002.
+* [Public and Counterpublics](http://pierredepaz.net/teaching/politics-of-code/readings/7-midterms/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
 
 ---
 
@@ -69,8 +69,8 @@ Here is a list of all the required readings, by week:
 
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
 *  [Timeline Algorithms](http://inessential.com/2014/09/16/timeline_algorithms), B. Simmons, inessential.com 
-* The Majority Illusion in Social Networks, K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
-* A First Look At User Activity On Tinder, G. Tyson, V. Perta et. al., arXiv.org
+* [The Majority Illusion in Social Networks](http://pierredepaz.net/teaching/politics-of-code/readings/8-networks/TheMajorityIllusion.pdf), K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
+* [A First Look At User Activity On Tinder](http://pierredepaz.net/teaching/politics-of-code/readings/8-networks/UserActivityOnTinder.pdf), G. Tyson, V. Perta et. al., arXiv.org
 
 ---
 
@@ -78,9 +78,9 @@ Here is a list of all the required readings, by week:
 #### Self-Representation
 
 * Computer Power and Human Reason,  J. Weizenbaum, W. H. Freeman, 1976. Chap 4.
-* Objects of Intense Feeling: The Case of the Twitter API,  A. O’Connell, Computational Culture, 2013.
+* [Objects of Intense Feeling: The Case of the Twitter API](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/ObjectsOfIntenseFeeling.pdf),  A. O’Connell, Computational Culture, 2013.
 * [The HR Person at Your Next Job Might Actually Be a Bot] (https://www.technologyreview.com/s/602068/the-hr-person-at-your-next-job-may-actually-be-a-bot/), W. Knight, The Technology Review, 2016.
-* Missing Masses, B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
+* [Missing Masses](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/MissingMasses_Latour.pdf), B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
 
 ---
 
@@ -90,15 +90,15 @@ Here is a list of all the required readings, by week:
 * [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
 * [The Ladies Vanish](http://thenewinquiry.com/essays/the-ladies-vanish/),  S. Wen, The New Inquiry, 2014.
 * [Designs For A New World](http://www.e-flux.com/journal/designs-for-a-new-world/), M. Wark, e-flux, 2014.
-* The Managed Heart: Commercialization of Human Feeling, A. R. Hoschild, University of California Press, 2012.
+* [The Managed Heart: Commercialization of Human Feeling](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/FeelingManagement.pdf), A. R. Hoschild, University of California Press, 2012.
 
 ---
 
 ### Week 11
 #### Economics - Ownership
 
-* Discourse on The Origins of Inequality, J.-J. Rousseau, 1754.
-* Commons-Based Peer Production and Virtue, Y. Bencher, H. Nissenbaum, Jour- nal Of Political Philosophy, 2006. 
+* [Discourse on The Origins of Inequality](http://pierredepaz.net/teaching/politics-of-code/readings/10-ownership/DiscourseOnInequality.pdf), J.-J. Rousseau, 1754.
+* [The Wealth Of Networks](http://www.benkler.org/Benkler_Wealth_Of_Networks_Chapter_1.pdf), Y. Benkler, benkler.org, 2006. 
 * [RoboCorp](https://aeon.co/essays/are-we-ready-for-companies-that-run-themselves), D. Z. Morris, Aeon, 2015.
 * [Ethereum, Freenet or Skynet?](https://blog.p2pfoundation.net/ethereum-freenet-or-skynet/2014/11/19), P. De Filippi, 2014.
 ---
@@ -106,8 +106,8 @@ Here is a list of all the required readings, by week:
 ### Week 12
 #### Ecology
 
-* The Tragedy of the Commons, G. Harding, Science, 1968.
-* An Empirical Study of Practitioners' Perspectives on Green Software Engineering, ICSE, 2016.
+* [The Tragedy of the Commons](http://pierredepaz.net/teaching/politics-of-code/readings/12-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
+* [An Empirical Study of Practitioners' Perspectives on Green Software Engineering](http://pierredepaz.net/teaching/politics-of-code/readings/12-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
 * [What Can A Technologist Do About Climate Change?](http://worrydream.com/ClimateChange/), B. Victor,  worrydream.com
 * [The Environmental Toll of a Netflix Binge] (http://www.theatlantic.com/technology/archive/2015/12/there-are-no-clean-clouds/420744/), I. Burrington, The Atlantic, 2015.
 
@@ -118,7 +118,7 @@ Here is a list of all the required readings, by week:
 
 * Speaking Code: Coding as Aesthetic and Political Expression, G. Cox, MIT Press, 2012,  Chap. 2.
 * [Null Programs and the Uninscribed](http://esoteric.codes/post/125932746558/null-programs-and-the-uninscribed), D. Temkin, esoteric.codes, 2015.
-* Protected Mode, F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
+* [Protected Mode](http://pierredepaz.net/teaching/politics-of-code/readings/13-expressive/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
 * [Human And Machine Sign Systems](http://conferences.idealliance.org/extreme/html/2002/Piez01/EML2002Piez01.html), W. Piez, Proceedings of Extreme Markup Languages, 2002.
 
 ---
