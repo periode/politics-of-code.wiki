@@ -70,6 +70,7 @@ Here is a list of all the required readings, by week:
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
 *  [Timeline Algorithms](http://inessential.com/2014/09/16/timeline_algorithms), B. Simmons, inessential.com 
 * The Majority Illusion in Social Networks, K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
+* A First Look At User Activity On Tinder, G. Tyson, V. Perta et. al., arXiv.org
 
 ---
 
@@ -77,8 +78,8 @@ Here is a list of all the required readings, by week:
 #### Self-Representation
 
 * Computer Power and Human Reason,  J. Weizenbaum, W. H. Freeman, 1976. Chap 4.
- * Objects of Intense Feeling,  A. O’Connell, Computational Culture, 2013
-* Singles In America: Data representation of romantic lives, match.com, 2016
+* Objects of Intense Feeling: The Case of the Twitter API,  A. O’Connell, Computational Culture, 2013.
+* [The HR Person at Your Next Job Might Actually Be a Bot] (https://www.technologyreview.com/s/602068/the-hr-person-at-your-next-job-may-actually-be-a-bot/), W. Knight, The Technology Review, 2016.
 * Missing Masses, B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
 
 ---
@@ -86,26 +87,27 @@ Here is a list of all the required readings, by week:
 ### Week 10:
 #### Economics - Labor
 
-* Uber’s Drivers: Information Asymmetries and Control in Dynamic Work, A. Rosenblat, Data & Society, 2015 
-* The Ladies Vanish,  S. Wen, The New Inquiry, 2014.
-* Designs For A New World, M. Wark, e-flux, http://www.e-flux.com/journal/designs-for-a-new-world/
-* The Managed Heart: Commercialization of Human Feeling, A. R. Hoschild, University of California Press, 2012
+* [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
+* [The Ladies Vanish](http://thenewinquiry.com/essays/the-ladies-vanish/),  S. Wen, The New Inquiry, 2014.
+* [Designs For A New World](http://www.e-flux.com/journal/designs-for-a-new-world/), M. Wark, e-flux, 2014.
+* The Managed Heart: Commercialization of Human Feeling, A. R. Hoschild, University of California Press, 2012.
 
 ---
 
 ### Week 11
 #### Economics - Ownership
 
-* Commons-based Peer Production and Virtue, Y. Bencher, H. Nissenbaum, Jour- nal Of Political Philosophy, 2006. 
-* RoboCorp, D. Z. Morris, Aeon, 2015 
-* Ethereum is the Forefront of Digital Currency, F. Ehrsam, 2016
-
+* Discourse on The Origins of Inequality, J.-J. Rousseau, 1754.
+* Commons-Based Peer Production and Virtue, Y. Bencher, H. Nissenbaum, Jour- nal Of Political Philosophy, 2006. 
+* [RoboCorp](https://aeon.co/essays/are-we-ready-for-companies-that-run-themselves), D. Z. Morris, Aeon, 2015.
+* [Ethereum, Freenet or Skynet?](https://blog.p2pfoundation.net/ethereum-freenet-or-skynet/2014/11/19), P. De Filippi, 2014.
 ---
 
 ### Week 12
 #### Ecology
 
-* An empirical study of practitioners' perspectives on green software engineering, ICSE, 2016.
+* The Tragedy of the Commons, G. Harding, Science, 1968.
+* An Empirical Study of Practitioners' Perspectives on Green Software Engineering, ICSE, 2016.
 * [What Can A Technologist Do About Climate Change?](http://worrydream.com/ClimateChange/), B. Victor,  worrydream.com
 * [The Environmental Toll of a Netflix Binge] (http://www.theatlantic.com/technology/archive/2015/12/there-are-no-clean-clouds/420744/), I. Burrington, The Atlantic, 2015.
 
@@ -123,6 +125,8 @@ Here is a list of all the required readings, by week:
 
 ### Week 14
 #### User-testing
+
+* [Guidelines for User-Testing](http://thinkapps.com/blog/design/user-testing-guide/), D. Cengjia, thinkapps.com
 
 ---
 
