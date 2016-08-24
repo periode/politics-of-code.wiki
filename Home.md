@@ -2,9 +2,9 @@ Welcome to the Politics Of Code wiki!
 
 Here, you'll find:
 
-* All the readings, available either online or in PDF form
-* A list of possible presentation topics (not exhaustive!)
-* The schedule for presentations
+* [All readings](https://github.com/pierredepaz/politics-of-code/wiki/Readings), by week, available either online or in PDF form.
+* [A list of possible presentation topics](https://github.com/pierredepaz/politics-of-code/wiki/Presentation-Topics) (not exhaustive!)
+* [The schedule for presentations](https://github.com/pierredepaz/politics-of-code/wiki/Presentation-Schedule)
 * The list of your classmates' servers' IP addresses
-* The list of all the workshops
-** Notes for each workshops
+* [The list of all the workshops](https://github.com/pierredepaz/politics-of-code/wiki/Workshops), by week.
+* Notes for each workshops
