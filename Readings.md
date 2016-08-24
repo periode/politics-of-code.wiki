@@ -19,7 +19,7 @@
 
 * [How Computer Systems Embody Values](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/HowComputersSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
 * [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), J. Angwin, J. Larson, S. Mattu, L. Kirchner, ProPublica, 2016.
-* Remediation, J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
+* [Remediation: Understanding New Media](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/Remediation.pdf), J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
 * [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
 
 ---
@@ -99,6 +99,7 @@
 * [The Wealth Of Networks](http://www.benkler.org/Benkler_Wealth_Of_Networks_Chapter_1.pdf), Y. Benkler, benkler.org, 2006. 
 * [RoboCorp](https://aeon.co/essays/are-we-ready-for-companies-that-run-themselves), D. Z. Morris, Aeon, 2015.
 * [Ethereum, Freenet or Skynet?](https://blog.p2pfoundation.net/ethereum-freenet-or-skynet/2014/11/19), P. De Filippi, 2014.
+
 ---
 
 ### Week 12 - 11/22
