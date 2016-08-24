@@ -75,7 +75,7 @@
 ### Week 9 - 11/01
 #### Self-Representation
 
-* Computer Power and Human Reason,  J. Weizenbaum, W. H. Freeman, 1976. Chap 4.
+* [Computer Power and Human Reason](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/ObjectsOfIntenseFeeling.pdf),  J. Weizenbaum, W. H. Freeman, 1976. Introduction.
 * [Objects of Intense Feeling: The Case of the Twitter API](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/ObjectsOfIntenseFeeling.pdf),  A. O’Connell, Computational Culture, 2013.
 * [The HR Person at Your Next Job Might Actually Be a Bot] (https://www.technologyreview.com/s/602068/the-hr-person-at-your-next-job-may-actually-be-a-bot/), W. Knight, The Technology Review, 2016.
 * [Missing Masses](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/MissingMasses_Latour.pdf), B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
