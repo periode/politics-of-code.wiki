@@ -93,7 +93,7 @@
 ### Week 12 - 11/24
 #### Expressive Code
 
-
+- Reading and writing non-functional code (manifesto/essays/short stories)
 
 ---
 
