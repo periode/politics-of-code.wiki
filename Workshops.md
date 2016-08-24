@@ -98,10 +98,7 @@
 ---
 
 ### Week 13 - 12/01
-#### Ecology
-
-* No Classes (UAE Holiday)
-
+#### No Classes (UAE Holiday)
 
 ---
 
