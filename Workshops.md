@@ -79,13 +79,14 @@
 ### Week 10 - 11/10
 #### Economics - Labor
 
-
+- Introduction to Chrome Extensions
 
 ---
 
 ### Week 11 - 11/17
 #### Economics - Ownership
 
+- Open Session (Augmented Reality/Virtual Reality in Unity?)
 
 ---
 
