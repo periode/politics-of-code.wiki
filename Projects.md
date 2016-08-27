@@ -61,3 +61,4 @@ A list of political software to look at/be inspired by/think about:
 * [Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/), removes the numbers from the Facebook website.
 * [Frag Den Staat](https://fragdenstaat.de), a tool to automatically apply for a FoIA request (in Germany).
 * [Ask The EU](http://www.asktheeu.org), similar, on the scale of the European Union.
+* [DoNotPay](http://www.donotpay.co.uk/signup.php), a bot which helps people contest unjust fines.
