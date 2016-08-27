@@ -56,3 +56,6 @@ A list of political software to look at/be inspired by/think about:
 * [A Tool to Deceive and Slaughter](http://caleblarsen.com/a-tool-to-deceive-and-slaughter/), a self-selling item on eBay.
 * [Hell is Other People](http://hell.j38.net/), using the Foursquare API, this helps you avoid your friends.
 * [Avoid Humans](http://avoidhumans.com/), a similar project.
+* [Citizen-ex](http://citizen-ex.com/), a recap of your digital citizenship.
+* [Ghostery](https://www.ghostery.com/our-solutions/ghostery-browser-extension/), lets you know what is tracking you on every webpage.
+* [Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/), removes the numbers from the Facebook website.
