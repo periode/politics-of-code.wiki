@@ -40,32 +40,28 @@ A list of political software to look at/be inspired by/think about:
 * [Injected Image Exchange](https://github.com/leoneckert/injected-image-exchange), exchanging http requests between users on the same network.
 * [MemoPol](https://wiki.laquadrature.net/Portal:Political_Memory), tracking the voting histories of Members of Parliament. Most recent version is [here](https://memopol.lqdn.fr/).
 * [Bibliotecha](http://bibliotecha.info/), a DIY, digital library.
+* [Apertus](https://www.apertus.org/axiom), open source film production.
+* [High Retention, Slow Delivery](http://dismagazine.com/dystopia/67039/constant-dullaart-100000-followers-for-everyone/), revealing the impact of Instagram followers in the art world.
+* [jennifer.ps](http://jennifer.ps/), the first photoshopped picture.
+* [InterPlanetary File System](https://ipfs.io/), a decentralized alternative to file storage.
+* [Occupy.here](http://occupyhere.org/), an alternative for the Occupy Wall Street movement.
 
 
 
 ### People
 
-* [Bionymous](http://biononymous.com/)
-* Deep Lab
+* [Surya Mattu](http://www.suryamattu.com/)
 * [Evan Roth](http://www.evan-roth.com/about/)
 * [Bureau of Inverse Technology](http://www.bureauit.org/decade/index.html)
 * [James Bridle](http://shorttermmemoryloss.com/)
-* [FAT Lab(http://fffff.at/)
-* [UBER-MORGEN](http://ubermorgen.com/UM/index.html)
 * [Julian Oliver](https://julianoliver.com/)
-* Luke DuBois
+* [Luke DuBois](http://www.lukedubois.com/)
 * [Tahir Hemphill](http://www.tahirhemphill.com/)
 * [Zach Gage](http://www.stfj.net/)
-* Sam Lavigne
+* [Sam Lavigne](http://lav.io/)
 * [Adam Harvey](https://ahprojects.com/)
-* [NYT Labs](http://nytlabs.com/)
-* Allison Burtch
+* [Allison Burtch](http://www.allisonburtch.net/)
 * [Paolo Cirio](http://www.paolocirio.net/)
 * [Josh Begley](https://joshbegley.com/)
 * [Burak Arikan](http://burak-arikan.com/works/)
-
-
-### Events
-
-* Pro:Publica
-* Chaos Communication Congress
+* [Ingrid Burrington](http://lifewinning.com/)
