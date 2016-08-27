@@ -1,0 +1,30 @@
+Here you'll find a list of documentations, tutorials, libraries and tools for all tech-related matters:
+
+
+### General:
+
+* [Programmable Web](http://www.programmableweb.com/) - A general hub for all things API-related.
+* [Lynda](https://www.lynda.com/) - Almost exhaustive website for online learning, free access from an NYU account.
+* [Simple HTML & CSS](http://www.htmlandcssbook.com/) - Getting up to speed on HTML & CSS.
+* [Command Line](http://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - A guide to basic UNIX command line.
+* [ElizaScript](http://www.elizascript.net/) - A Simple scripting language for chatbots.
+* [wit.ai]()
+* [Mastering the Chrome Dev Tool](http://blog.teamtreehouse.com/mastering-developer-tools-console)
+* [RegEx Golf](http://www.regex.alf.nu/) - Testing your Regular Expression skillz.
+
+
+
+### JavaScript
+
+* Eloquent JavaScript
+* [PhantomJS](http://phantomjs.org/) - executing non-programmable interactions programmatically.
+* [Getting Started With socket.io](https://www.twilio.com/blog/2015/10/getting-started-with-socket-io-adding-real-time-events-to-your-node-js-express-app.html) - Introduction to socket.io
+* [Developing Chrome Extensions](http://code.tutsplus.com/tutorials/developing-google-chrome-extensions--net-33076)
+* [Tips for Git](http://www.alexkras.com/19-git-tips-for-everyday-use/) - Better Git use (Advanced)
+
+
+### Python
+
+* [Learn Python The Hard Way](https://learnpythonthehardway.org/book/) - It's all in the title!
+* [Python Programming for the Humanities](http://www.karsdorp.io/python-course/) - Processing/Deprocessing textual data
+* [Requests](http://docs.python-requests.org/en/master/) - Python Library for HTTP requests
