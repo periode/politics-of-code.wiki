@@ -1,0 +1,71 @@
+A list of political software to look at/be inspired by/think about:
+
+
+### Works
+
+* [Greetings, Fellow Alienated Subjects of Late Capitalism](http://greetingsfellowalienatedsubjectoflatecapitalism.com/), a suite of ideas to expose and resist capitalist ideology.
+* [Greenhouse](http://allaregreen.us/), a chrome extension displaying the funding behind US politicians.
+* [Google Will Eat Itself](http://gwei.org/index.php), an attempt at out-smarting Google.
+* [Female Extension](http://www.artwarez.org/femext/content/femextEN.html), a performance around female artists on the Internet.
+* [ScareMail](http://bengrosser.com/projects/scaremail/), a tool to confuse the NSA.
+* [FloodWatch](http://floodwatch.o-c-r.org/), reverse-engineering web advertisement.
+* [Reporter](http://feltron.com/Reporter.html), a critical look at personal data gathering. See its [creative writing component](https://backchannel.com/you-are-not-your-browser-history-cdff623a3b24#.1cf7aqz1g).
+* [Trackography](https://trackography.org/#SAU_2), a visualization tool about cross-country network connections.
+* [The Real Costs](http://therealcosts.com/), a firefox extension showing the CO2 emissions of the e-commerce websites you visit.
+* [Suicide Machine 2.0](http://suicidemachine.org/), shedding light on our online personalities.
+* [Punk Rock 101](http://www.coryarcangel.com/things-i-made/2006-012-punkrock-101), comparing suicide letters with Google Ads.
+* [Direction to last visitor](http://directionstolastvisitor.com/) - deprecated -, a testimony to the ephemeral web.
+* [America's Got No Talent](http://www.americasgot-notalent.com/), revealing the relationships between social media and reality TV.
+* [Out of Sight, Out of Mind](http://drones.pitchinteractive.com/), a visualization of Drone strikes.
+* [The Refugee Project](http://www.therefugeeproject.org/), a visualization of refugee trails since 1975.
+* [Selfie City](http://selfiecity.net/), what could selfies reveal about our geographic location?
+* [War Or Peace](http://warorpeace.net/), a constant query as to whether people on Google search more for war or for peace.
+* [Prison Map](http://prisonmap.com/about), revealing the carceral system of the United States.
+* [Loophole for all](http://www.paolocirio.net/work/loophole-for-all/), exposing the offshore banking system.
+* [Face to Facebook](http://www.face-to-facebook.net/index.php), targeting the most important resource of tech giants.
+* [Vote-Auction](http://www.vote-auction.net/), buying and selling votes for the US presidential election.
+* [Free Universal Construction Kit](http://fffff.at/free-universal-construction-kit), acting as an interface for all toys.
+* [Drone-Stre.am](http://dronestre.am/), an open API for real-time data about drone strikes.
+* [Botanicalls](https://www.botanicalls.com/kits/), helping you water plants through Twitter updates.
+* [Hip-Hop Word Count](http://staplecrops.com/category/hip_hop_word_count/), accentuating the cultural relevance of black culture in the digital age.
+* [Big Data Pawn Shop](http://bigdatapawnshop.com/#), selling personal data captured by various means.
+* [suicide-box](http://www.bureauit.org/decade/projects.html#suicidebox), capturing video of people jumping off the Golden Gate Bridge.
+* [noscroll](https://chrome.google.com/webstore/detail/noscroll/phjbpbibhgfcinkkmfghfdhnipnambfm), counters the infinite-scrolling design decision of some websites.
+* [Commodify.us](http://commodify.us/about), a web app allowing you to sell your data yourself.
+* [Non-AdBlock](https://chrome.google.com/webstore/detail/nonad-block/mjdphmpknkepficogfmnfhabmlngggip?hl=en-US), blocks everything but the ads.
+* [Bespoke Predictive Policing](https://bclifton.github.io/pp/), drawing your own predictive crime map.
+* [Mansplain it to me](http://mansplainitto.me/), recreating the experience of [mansplaining](http://www.theatlantic.com/sexes/print/2012/11/a-cultural-history-of-mansplaining/264380/) for all.
+* [StopShop](https://www.behance.net/gallery/29696545/StopShop-An-Online-Shopping-Intervention), an online shopping intervention for compulsive buyers.
+* [SimBorder](http://www.pierredepaz.net/sim-border/), a simulation of the intricacies of the refugee crisis at the bureaucratic level.
+* [Injected Image Exchange](https://github.com/leoneckert/injected-image-exchange), exchanging http requests between users on the same network.
+* [MemoPol](https://wiki.laquadrature.net/Portal:Political_Memory), tracking the voting histories of Members of Parliament. Most recent version is [here](https://memopol.lqdn.fr/).
+* [Bibliotecha](http://bibliotecha.info/), a DIY, digital library.
+
+
+
+### People
+
+* [Bionymous](http://biononymous.com/)
+* Deep Lab
+* [Evan Roth](http://www.evan-roth.com/about/)
+* [Bureau of Inverse Technology](http://www.bureauit.org/decade/index.html)
+* [James Bridle](http://shorttermmemoryloss.com/)
+* [FAT Lab(http://fffff.at/)
+* [UBER-MORGEN](http://ubermorgen.com/UM/index.html)
+* [Julian Oliver](https://julianoliver.com/)
+* Luke DuBois
+* [Tahir Hemphill](http://www.tahirhemphill.com/)
+* [Zach Gage](http://www.stfj.net/)
+* Sam Lavigne
+* [Adam Harvey](https://ahprojects.com/)
+* [NYT Labs](http://nytlabs.com/)
+* Allison Burtch
+* [Paolo Cirio](http://www.paolocirio.net/)
+* [Josh Begley](https://joshbegley.com/)
+* [Burak Arikan](http://burak-arikan.com/works/)
+
+
+### Events
+
+* Pro:Publica
+* Chaos Communication Congress
