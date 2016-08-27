@@ -59,3 +59,5 @@ A list of political software to look at/be inspired by/think about:
 * [Citizen-ex](http://citizen-ex.com/), a recap of your digital citizenship.
 * [Ghostery](https://www.ghostery.com/our-solutions/ghostery-browser-extension/), lets you know what is tracking you on every webpage.
 * [Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/), removes the numbers from the Facebook website.
+* [Frag Den Staat](https://fragdenstaat.de), a tool to automatically apply for a FoIA request (in Germany).
+* [Ask The EU](http://www.asktheeu.org), similar, on the scale of the European Union.
