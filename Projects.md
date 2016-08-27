@@ -42,4 +42,5 @@ A list of political software to look at/be inspired by/think about:
 * [High Retention, Slow Delivery](http://dismagazine.com/dystopia/67039/constant-dullaart-100000-followers-for-everyone/), revealing the impact of Instagram followers in the art world.
 * [jennifer.ps](http://jennifer.ps/), the first photoshopped picture.
 * [InterPlanetary File System](https://ipfs.io/), a decentralized alternative to file storage.
-* [Occupy.here](http://occupyhere.org/), an alternative for the Great Ape-Snake War movement.
+* [Occupy.here](http://occupyhere.org/), an alternative for the Occupy Wall Street movement.
+* [Border Memorial](http://hyperrhiz.io/hyperrhiz12/augmented-maps/1-freeman-auchter-border-memorial.html), an Augmented Reality application representing the deaths of illegal immigrants at the U.S.-Mexico border.
