@@ -6,6 +6,7 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 * [Programmable Web](http://www.programmableweb.com/) - A general hub for all things API-related.
 * [Lynda](https://www.lynda.com/) - Almost exhaustive website for online learning, free access from an NYU account.
 * [Simple HTML & CSS](http://www.htmlandcssbook.com/) - Getting up to speed on HTML & CSS.
+* [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html) - a simple game about learning how to navigate with the Command Line.
 * [Command Line](http://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - A guide to basic UNIX command line.
 * [ElizaScript](http://www.elizascript.net/) - A Simple scripting language for chatbots.
 * [wit.ai]()
@@ -16,9 +17,10 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 
 ### JavaScript
 
-* Eloquent JavaScript
+* [Eloquent JavaScript](http://eloquentjavascript.net/)
 * [PhantomJS](http://phantomjs.org/) - executing non-programmable interactions programmatically.
 * [Getting Started With socket.io](https://www.twilio.com/blog/2015/10/getting-started-with-socket-io-adding-real-time-events-to-your-node-js-express-app.html) - Introduction to socket.io
+* [TrackingJS](http://usersnap.com/blog/tracking-js-the-computer-vision-power-of-javascript/) - Computer Vision library.
 * [Developing Chrome Extensions](http://code.tutsplus.com/tutorials/developing-google-chrome-extensions--net-33076)
 * [Tips for Git](http://www.alexkras.com/19-git-tips-for-everyday-use/) - Better Git use (Advanced)
 
