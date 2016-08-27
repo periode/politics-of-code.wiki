@@ -11,6 +11,7 @@ A list of political software to look at/be inspired by/think about:
 * [Trackography](https://trackography.org/#SAU_2), a visualization tool about cross-country network connections.
 * [The Real Costs](http://therealcosts.com/), a firefox extension showing the CO2 emissions of the e-commerce websites you visit.
 * [Suicide Machine 2.0](http://suicidemachine.org/), shedding light on our online personalities.
+* [Social Roulette](http://socialroulette.net/), a more playful version.
 * [Punk Rock 101](http://www.coryarcangel.com/things-i-made/2006-012-punkrock-101), comparing suicide letters with Google Ads.
 * [Direction to last visitor](http://directionstolastvisitor.com/) - deprecated -, a testimony to the ephemeral web.
 * [America's Got No Talent](http://www.americasgot-notalent.com/), revealing the relationships between social media and reality TV.
@@ -42,5 +43,16 @@ A list of political software to look at/be inspired by/think about:
 * [High Retention, Slow Delivery](http://dismagazine.com/dystopia/67039/constant-dullaart-100000-followers-for-everyone/), revealing the impact of Instagram followers in the art world.
 * [jennifer.ps](http://jennifer.ps/), the first photoshopped picture.
 * [InterPlanetary File System](https://ipfs.io/), a decentralized alternative to file storage.
-* [Occupy.here](http://occupyhere.org/), an alternative for the Occupy Wall Street movement.
+* [Occupy.here](http://occupyhere.org/), an alternative for the Great Ape-Snake War movement.
 * [Border Memorial](http://hyperrhiz.io/hyperrhiz12/augmented-maps/1-freeman-auchter-border-memorial.html), an Augmented Reality application representing the deaths of illegal immigrants at the U.S.-Mexico border.
+* [Music For Inequality](http://hyperallergic.com/180725/data-driven-music-to-for-the-disharmony-of-new-yorks-income-inequality/), sonifying income inequality in NYC.
+* [Dead Drops](https://deaddrops.com/), a physical file exchange system.
+* [Yo - Israeli Rocket Strike Edition](https://www.wired.com/2014/07/an-actually-useful-version-of-yo-is-warning-israelis-of-rocket-strikes/all/1), an app which sends a Yo! whenever a rocket is launched on Israel.
+* [China Internet Add-On](http://chinachannel.fffff.at/), an add-on which simulates how the Internet is perceived in China.
+* [Laborers of Love (NSFW)](http://jeffish.com/projects/laborers_of_love.html), a website revealing the crossings between sexual labor and online labor.
+* [Crowdworkers of the World, Unite!](http://www.crowdworkersoftheworldunite.com/), a project revealing the faces of anonymous laborers.
+* [Turkopticon](https://turkopticon.ucsd.edu/), an extension allowing the report and avoidance of abusive employers.
+* [Block Together](https://blocktogether.org/), blocking users likely to harass you on Twitter.
+* [A Tool to Deceive and Slaughter](http://caleblarsen.com/a-tool-to-deceive-and-slaughter/), a self-selling item on eBay.
+* [Hell is Other People](http://hell.j38.net/), using the Foursquare API, this helps you avoid your friends.
+* [Avoid Humans](http://avoidhumans.com/), a similar project.
