@@ -2,6 +2,7 @@
 #### Introduction
 
 * [Electronic Civil Disobedience](http://pierredepaz.net/teaching/politics-of-code/readings/1-intro/ElectronicCivilDisobedience.pdf), CAE, Printed Matter, 1994.
+* [Leverage Points: Places To Intervene in a System](http://pierredepaz.net/teaching/politics-of-code/readings/1-intro/Leverage_Points.pdf), Donnella Meadows, The Sustainability Institute, 1999.
 
 ---
 
