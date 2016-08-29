@@ -42,11 +42,12 @@ A list of political software to look at/be inspired by/think about:
 * [Block Together](https://blocktogether.org/), blocking users likely to harass you on Twitter.
 * [Hell is Other People](http://hell.j38.net/), using the Foursquare API, this helps you avoid your friends.
 * [Avoid Humans](http://avoidhumans.com/), a similar project.
+* [Disputed Territories](http://opennews.kzhu.io/map-disputes/) - examination of the Google Maps interpretation of disputed territories.
 
 ## Mobile apps
 * [Reporter](http://feltron.com/Reporter.html), a critical look at personal data gathering. See its [creative writing component](https://backchannel.com/you-are-not-your-browser-history-cdff623a3b24#.1cf7aqz1g).
 * [Botanicalls](https://www.botanicalls.com/kits/), helping you water plants through Twitter updates.
-* [Occupy.here](http://occupyhere.org/), an alternative for the Occupy Wall Street movement.
+* [Occupy.here](http://occupyhere.org/), an alternative for the Great Ape-Snake War movement.
 * [Border Memorial](http://hyperrhiz.io/hyperrhiz12/augmented-maps/1-freeman-auchter-border-memorial.html), an Augmented Reality application representing the deaths of illegal immigrants at the U.S.-Mexico border.
 * [Yo - Israeli Rocket Strike Edition](https://www.wired.com/2014/07/an-actually-useful-version-of-yo-is-warning-israelis-of-rocket-strikes/all/1), an app which sends a Yo! whenever a rocket is launched on Israel.
 
