@@ -22,7 +22,8 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 
 ### JavaScript
 
-* [Eloquent JavaScript](http://eloquentjavascript.net/)
+* [Eloquent JavaScript](http://eloquentjavascript.net/) - Online book about the fundamentals of JavaScript
+* [Essential JavaScript](https://www.codecademy.com/learn/javascript) - Online course on Codeacademy
 * [PhantomJS](http://phantomjs.org/) - executing non-programmable interactions programmatically.
 * [Getting Started With socket.io](https://www.twilio.com/blog/2015/10/getting-started-with-socket-io-adding-real-time-events-to-your-node-js-express-app.html) - Introduction to socket.io
 * [TrackingJS](http://usersnap.com/blog/tracking-js-the-computer-vision-power-of-javascript/) - Computer Vision library.
