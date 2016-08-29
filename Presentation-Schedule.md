@@ -1,5 +1,5 @@
 ### Presenters and their topics
-* add your name here
+* add your name here and your presentation topic!
 
 ### Presentation Schedule (TBD)
 
