@@ -1,3 +1,22 @@
+### Table of Contents
+* [Week 1](#week-1---0830) - Intro
+* [Week 2](#week-2---0906) - Public Space
+* [Week 3](#week-3---0913) - Software Biases
+* [Week 4](#week-4---0920) - Modeling Society
+* [Week 5](#week-5---0927) - Government Control
+* [Week 6](#week-6---1004) - Popular Organization
+* [Week 7](#week-7---1011) - Publics (Midterm)
+* [Week 8](#week-8---1018) - Social Networks
+* [Week 9](#week-9---1101) - Self-Representation
+* [Week 10](#week-10---1108) - Labor
+* [Week 11](#week-11---1115) - Ownership
+* [Week 12](#week-12---1122) - Semiotics
+* [Week 13](#week-13---1129) - Ecology
+* [Week 14](#week-14---1206) - User-Testing
+* [Week 15](#week-15---1213) - Final
+
+
+
 ### Week 1 - 08/30
 #### Introduction
 
@@ -103,7 +122,7 @@
 ---
 
 ### Week 12 - 11/22
-#### SEMIOTICS
+#### Semiotics
 
 * [Speaking Code: Coding as Aesthetic and Political Expression](http://pierredepaz.net/teaching/politics-of-code/readings/13-expressive/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
 * [Null Programs and the Uninscribed](http://esoteric.codes/post/125932746558/null-programs-and-the-uninscribed), D. Temkin, esoteric.codes, 2015.
