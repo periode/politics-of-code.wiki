@@ -3,17 +3,22 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 
 ### General:
 
-* [Programmable Web](http://www.programmableweb.com/) - A general hub for all things API-related.
+
 * [Lynda](https://www.lynda.com/) - Almost exhaustive website for online learning, free access from an NYU account.
-* [Simple HTML & CSS](http://www.htmlandcssbook.com/) - Getting up to speed on HTML & CSS.
 * [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html) - a simple game about learning how to navigate with the Command Line.
 * [Command Line](http://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - A guide to basic UNIX command line.
 * [ElizaScript](http://www.elizascript.net/) - A Simple scripting language for chatbots.
-* [wit.ai]()
-* [Mastering the Chrome Dev Tool](http://blog.teamtreehouse.com/mastering-developer-tools-console)
+* [wit.ai](http://wit.ai)
 * [RegEx Golf](http://www.regex.alf.nu/) - Testing your Regular Expression skillz.
 
 
+### Web
+
+* [W3Schools](http://www.w3schools.com/) - The beginner's documentation for all things web.
+* [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web) - The intermediate documentation for all things web.
+* [Programmable Web](http://www.programmableweb.com/) - A general hub for all things API-related.
+* [Simple HTML & CSS](http://www.htmlandcssbook.com/) - Getting up to speed on HTML & CSS.
+* [Mastering the Chrome Dev Tool](http://blog.teamtreehouse.com/mastering-developer-tools-console)
 
 ### JavaScript
 
