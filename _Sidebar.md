@@ -2,6 +2,10 @@
 
 **[Technical Documentation](https://github.com/pierredepaz/politics-of-code/wiki/Technical)**
 
+**[Readings](https://github.com/pierredepaz/politics-of-code/wiki/Readings)**
+
+**[Workshop Schedule](https://github.com/pierredepaz/politics-of-code/wiki/Workshop-Schedule)**
+
 **Resources**
 * [Projects](https://github.com/pierredepaz/politics-of-code/wiki/Projects)
 * [People](https://github.com/pierredepaz/politics-of-code/wiki/People)
@@ -12,4 +16,4 @@
 * 1. [Developing Offline](https://github.com/pierredepaz/politics-of-code/wiki/1.-Developing-Offline)
 * 1. [Getting Online](https://github.com/pierredepaz/politics-of-code/wiki/1.-Getting-online)
 * 2. [Node Modules](https://github.com/pierredepaz/politics-of-code/wiki/2.-Node-Modules)
-* 2. [I/O: Submitting forms]()
+* 2. [I/O: Submitting and Processing Forms](https://github.com/pierredepaz/politics-of-code/wiki/2.-I-O:-Forms)
