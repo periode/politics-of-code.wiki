@@ -2,6 +2,8 @@ An ever-expanding list of organizations working with political software:
 
 ### Organizations
 
+* [MIT Media Lab](https://www.media.mit.edu/)
+* [Electronic Frontier Foundation](https://www.eff.org/)
 * [Data & Society](http://datasociety.net/)
 * [Tow Center For Digital Journalism](http://towcenter.org/)
 * [The Guardian Project](https://guardianproject.info/)
