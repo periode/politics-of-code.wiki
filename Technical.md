@@ -10,6 +10,7 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 * [ElizaScript](http://www.elizascript.net/) - A Simple scripting language for chatbots.
 * [wit.ai](http://wit.ai)
 * [RegEx Golf](http://www.regex.alf.nu/) - Testing your Regular Expression skillz.
+* [Tips for Git](http://www.alexkras.com/19-git-tips-for-everyday-use/) - Better Git use (Advanced)
 
 
 ### Web
@@ -28,7 +29,6 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 * [Getting Started With socket.io](https://www.twilio.com/blog/2015/10/getting-started-with-socket-io-adding-real-time-events-to-your-node-js-express-app.html) - Introduction to socket.io
 * [TrackingJS](http://usersnap.com/blog/tracking-js-the-computer-vision-power-of-javascript/) - Computer Vision library.
 * [Developing Chrome Extensions](http://code.tutsplus.com/tutorials/developing-google-chrome-extensions--net-33076)
-* [Tips for Git](http://www.alexkras.com/19-git-tips-for-everyday-use/) - Better Git use (Advanced)
 
 
 ### Python
