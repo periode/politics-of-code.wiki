@@ -16,6 +16,7 @@
 * [Week 15](#week-15---1213) - Final
 
 
+---
 
 ### Week 1 - 08/30
 #### Introduction
