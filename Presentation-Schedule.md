@@ -1,4 +1,7 @@
-### Presentation Schedule
+### Presenters and their topics
+* add your name here
+
+### Presentation Schedule (TBD)
 
 0. 09/01 - NO PRESENTATION
 1. 09/06
