@@ -15,6 +15,7 @@ A list of political software to look at/be inspired by/think about:
 * [DoNotPay](http://www.donotpay.co.uk/signup.php), a bot which helps people contest unjust fines.
 
 ## Network software/websites
+* [FloodNet](http://www.thing.net/~rdom/ecd/ZapTact.html), a first implementation of Electronic Civil Disobedience.
 * [Google Will Eat Itself](http://gwei.org/index.php), an attempt at out-smarting AdSense.
 * [FloodWatch](http://floodwatch.o-c-r.org/), reverse-engineering web advertisement.
 * [Trackography](https://trackography.org/#SAU_2), a visualization tool about cross-country network connections.
