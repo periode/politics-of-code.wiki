@@ -4,4 +4,4 @@ A list of events related to political software:
 * [Chaos Communication Congress](https://events.ccc.de/category/32c3/)
 * [Radical Networks](radicalnetworks.org)
 * [Databites](http://datasociety.net/databites/)
-* [Eyeo Festival](eyeofestival.com)
+* [Eyeo Festival](http://eyeofestival.com)
