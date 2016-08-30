@@ -5,13 +5,15 @@
 * Uber
 * Von Neumann Architecture
 * Paywalls
-* OAuth
+* Authentication Processes (OAuth)
 * Sgt. Star
-* Tygron
+* Tygron - urban planning simulation
 * Twitter
 * Tumblr
 * QQ
 * IRC
+* AIM
+* Spotify
 * disq.us
 * reddit
 * Google Search
