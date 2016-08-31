@@ -2,6 +2,7 @@ A list of political software to look at/be inspired by/think about:
 
 ## Local Software
 * [Greetings, Fellow Alienated Subjects of Late Capitalism](http://greetingsfellowalienatedsubjectoflatecapitalism.com/), a suite of ideas to expose and resist capitalist ideology.
+* [TrumpScript](https://github.com/samshadwell/TrumpScript), adapting radical political statements to programming languages.
 * [suicide-box](http://www.bureauit.org/decade/projects.html#suicidebox), capturing video of people jumping off the Golden Gate Bridge.
 * [SimBorder](http://www.pierredepaz.net/sim-border/), a simulation of the intricacies of the refugee crisis at the bureaucratic level.
 * [Papers, Please](http://papersplea.se/), a simulation of bureaucracy at a border control desk.
