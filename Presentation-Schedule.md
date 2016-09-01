@@ -1,6 +1,7 @@
 ### Presenters and their topics
 * add your name here and your presentation topic!
 * Isabelle (Spotify)
+* Abhi (Uber)
 
 ### Presentation Schedule (TBD)
 
