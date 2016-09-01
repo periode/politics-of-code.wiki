@@ -11,7 +11,7 @@
 0. 09/01 - NO PRESENTATION
 1. 09/06
 2. 09/13
-3. 09/20 - Abhi (Uber)
+3. 09/20 
 4. 09/27
 5. 10/04
 6. 10/11 - Yana (WhatsApp)
@@ -21,6 +21,6 @@
 10. 11/08 – Isabelle (Spotify)
 11. 11/15 - Arantza (Facebook)
 12. 11/22 
-13. 11/29
+13. 11/29 - Abhi (Uber)
 14. 12/06
 15. 12/13
