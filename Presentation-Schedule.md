@@ -10,7 +10,7 @@
 3. 09/20 - Abhi (uber)
 4. 09/27
 5. 10/04
-6. 10/11 - Yana (Google Maps)
+6. 10/11 - Yana 
 7. 10/18 - NO PRESENTATION - MIDTERM
 8. 10/25 - NO PRESENTATION - FALL BREAK
 9. 11/01 - Lama (Tumblr)
