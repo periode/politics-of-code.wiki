@@ -10,13 +10,13 @@
 3. 09/20 - Abhi (uber)
 4. 09/27
 5. 10/04
-6. 10/11 
+6. 10/11 - Yana
 7. 10/18 - NO PRESENTATION - MIDTERM
 8. 10/25 - NO PRESENTATION - FALL BREAK
 9. 11/01 - Lama (Tumblr)
 10. 11/08 – Isabelle 
 11. 11/15 - Arantza
-12. 11/22
+12. 11/22 
 13. 11/29
 14. 12/06
 15. 12/13
