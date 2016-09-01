@@ -2,20 +2,23 @@
 * add your name here and your presentation topic!
 * Isabelle (Spotify)
 * Abhi (Uber)
+* Yana (???)
+* Arantza (Facebook)
+* Lama (Tumblr)
 
 ### Presentation Schedule (TBD)
 
 0. 09/01 - NO PRESENTATION
 1. 09/06
 2. 09/13
-3. 09/20 - Abhi (uber)
+3. 09/20 - Abhi (Uber)
 4. 09/27
 5. 10/04
 6. 10/11 - Yana 
-7. 10/18 - NO PRESENTATION - MIDTERM
-8. 10/25 - NO PRESENTATION - FALL BREAK
+7. 10/18 - **MIDTERM**
+8. 10/25 - **FALL BREAK**
 9. 11/01 - Lama (Tumblr)
-10. 11/08 – Isabelle 
+10. 11/08 – Isabelle (Spotify)
 11. 11/15 - Arantza (Facebook)
 12. 11/22 
 13. 11/29
