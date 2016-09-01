@@ -2,7 +2,7 @@
 * add your name here and your presentation topic!
 * Isabelle (Spotify)
 * Abhi (Uber)
-* Yana (???)
+* Yana (WhatsApp)
 * Arantza (Facebook)
 * Lama (Tumblr)
 
@@ -14,7 +14,7 @@
 3. 09/20 - Abhi (Uber)
 4. 09/27
 5. 10/04
-6. 10/11 - Yana 
+6. 10/11 - Yana (WhatsApp)
 7. 10/18 - **MIDTERM**
 8. 10/25 - **FALL BREAK**
 9. 11/01 - Lama (Tumblr)
