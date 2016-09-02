@@ -6,6 +6,7 @@
 * Arantza (Facebook)
 * Lama (Tumblr)
 * Ale (Netflix)
+* María (YouTube)
 
 ### Presentation Schedule (TBD)
 
@@ -21,7 +22,7 @@
 9. 11/01 - Lama (Tumblr)
 10. 11/08 – Isabelle (Spotify)
 11. 11/15 - Arantza (Facebook)
-12. 11/22 
+12. 11/22 - María (YouTube)
 13. 11/29 - Abhi (Uber)
 14. 12/06
 15. 12/13
