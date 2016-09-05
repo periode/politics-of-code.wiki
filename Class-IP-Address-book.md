@@ -3,3 +3,5 @@
 * Yana - http://139.59.30.140 
 
 * Isabelle - http://139.59.5.37 
+
+* Chuksy - http://139.59.17.245
