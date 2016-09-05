@@ -7,6 +7,7 @@
 * Lama (Tumblr)
 * Ale (Netflix)
 * María (YouTube)
+* Khaled (Sgt. Star)
 
 ### Presentation Schedule (TBD)
 
@@ -25,4 +26,4 @@
 12. 11/22 - María (YouTube)
 13. 11/29 - Abhi (Uber)
 14. 12/06
-15. 12/13
+15. 12/13 - Khaled (Sgt. Star)
