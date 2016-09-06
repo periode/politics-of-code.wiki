@@ -2,16 +2,16 @@
 
 * [Yana](http://139.59.30.140)  
 
-* Isabelle - http://139.59.5.37 
+* [Isabelle](http://139.59.5.37) 
 
-* Chuksy - http://139.59.17.245
+* [Chuksy](http://139.59.17.245)
 
-* Khaled - http://139.59.22.181
+* [Khaled](http://139.59.22.181)
 
-* Arantza - http://139.59.30.218/
+* [Arantza](http://139.59.30.218)
 
-* María - http://139.59.8.57/
+* [María](http://139.59.8.57)
 
-* Lama - http://139.59.25.3
+* [Lama](http://139.59.25.3)
 
-* Abhi - http://139.59.22.162/
+* [Abhi](http://139.59.22.162)
