@@ -6,7 +6,7 @@
 
 * [Chuksy](http://139.59.17.245)
 
-* [Khaled](khalidhosani.com)
+* [Khaled](http://khalidhosani.com)
 
 * [Arantza](http://139.59.30.218)
 
