@@ -17,3 +17,4 @@
 * 1. [Getting Online](https://github.com/pierredepaz/politics-of-code/wiki/1.-Getting-online)
 * 2. [Node Modules](https://github.com/pierredepaz/politics-of-code/wiki/2.-Node-Modules)
 * 2. [I/O: Submitting and Processing Forms](https://github.com/pierredepaz/politics-of-code/wiki/2.-I-O:-Forms)
+* 3. [Updating your server to add a new project](https://github.com/pierredepaz/politics-of-code/wiki/2.-Add-a-project-to-your-remote-machine)
