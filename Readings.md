@@ -37,7 +37,7 @@
 ### Week 3 - 09/13
 #### Software Biases
 
-* [How Computer Systems Embody Values](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/HowComputersSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
+* [How Computer Systems Embody Values](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/HowComputerSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
 * [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), J. Angwin, J. Larson, S. Mattu, L. Kirchner, ProPublica, 2016.
 * [Remediation: Understanding New Media](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/Remediation.pdf), J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
 * [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
