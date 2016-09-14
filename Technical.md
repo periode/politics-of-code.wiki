@@ -4,6 +4,7 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 ### General:
 
 
+* [Running Mongoose on Windows](https://blog.ajduke.in/2013/04/10/install-setup-and-start-mongodb-on-windows/)
 * [Lynda](https://www.lynda.com/) - Almost exhaustive website for online learning, free access from an NYU account.
 * [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html) - a simple game about learning how to navigate with the Command Line.
 * [Command Line](http://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - A guide to basic UNIX command line.
