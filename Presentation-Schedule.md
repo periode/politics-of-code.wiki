@@ -5,7 +5,6 @@
 * Yana (WhatsApp)
 * Arantza (Facebook)
 * Lama (Tumblr)
-* Ale (Netflix)
 * María (YouTube)
 * Khaled (Sgt. Star)
 
@@ -16,7 +15,7 @@
 2. 09/13
 3. 09/20 
 4. 09/27
-5. 10/04 - Ale (Netflix)
+5. 10/04 - 
 6. 10/11 - Yana (WhatsApp)
 7. 10/18 - **MIDTERM**
 8. 10/25 - **FALL BREAK**
@@ -25,5 +24,5 @@
 11. 11/15 - Arantza (Facebook)
 12. 11/22 - María (YouTube)
 13. 11/29 - Abhi (Uber)
-14. 12/06
-15. 12/13 - Khaled (Sgt. Star)
+14. 12/06 - Khaled (Sgt. Star)
+15. 12/13 - 
