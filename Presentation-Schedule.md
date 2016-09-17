@@ -7,6 +7,7 @@
 * Lama (Tumblr)
 * María (YouTube)
 * Khaled (Sgt. Star)
+* Chuksy (Tor Browser)
 
 ### Presentation Schedule (TBD)
 
@@ -14,7 +15,7 @@
 1. 09/06
 2. 09/13
 3. 09/20 
-4. 09/27
+4. 09/27 - Chuksy (Tor Browser)
 5. 10/04 - 
 6. 10/11 - Yana (WhatsApp)
 7. 10/18 - **MIDTERM**
