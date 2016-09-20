@@ -12,3 +12,29 @@ Here, you'll find:
 * **[Documentation and guides](https://github.com/pierredepaz/politics-of-code/wiki/Technical)** for programming languages, APIs and tools used in class.
 * Notes for each workshops. (cf. the sidebar)
 * Examples of projects/people/events related/related to political software. (cf. the sidebar)
+
+
+### Guidelines for project submissions and presentations:
+
+Project Submissions (per person):
+
+0. your project NEEDS to be online
+1. Submit via Albert
+2. .zip file containing:
+	a. your write-up
+	b. the code of the project
+	c. a text file with the URL where i can find the project
+
+
+Project Presentations:
+
+
+1. What is the problem you wanted to address?
+
+2. What was the solution you offered?
+
+3. Show the project
+
+4. Show the code (or the coolest parts of the code) (everyone in the group explains something)
+
+5. How did it go when you tested it with someone else?
