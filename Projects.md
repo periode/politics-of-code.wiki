@@ -76,3 +76,4 @@ A list of political software to look at/be inspired by/think about:
 * [High Retention, Slow Delivery](http://dismagazine.com/dystopia/67039/constant-dullaart-100000-followers-for-everyone/), revealing the impact of Instagram followers in the art world.
 * [jennifer.ps](http://jennifer.ps/), the first photoshopped picture.
 * [A Tool to Deceive and Slaughter](http://caleblarsen.com/a-tool-to-deceive-and-slaughter/), a self-selling item on eBay.
+* [A Man Digging](http://dismagazine.com/dystopia/49510/a-man-digging/), a short movie about the aftermath of shooting video games.
