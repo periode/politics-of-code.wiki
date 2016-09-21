@@ -152,4 +152,4 @@
 ### Week 15 - 12/13
 #### Final Presentation
 
-* (On Disobedience)[https://joi.ito.com/weblog/2016/03/21/on-disobedience.html], J. Ito, joi.ito.com, 2016.
+* [On Disobedience](https://joi.ito.com/weblog/2016/03/21/on-disobedience.html), J. Ito, joi.ito.com, 2016.
