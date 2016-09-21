@@ -59,7 +59,7 @@
 
 * [Manufacturing Consent: The Political Economy Of The Mass Media](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
 * [Fighting ISIS Online](https://www.technologyreview.com/s/541801/fighting-isis-online/), D. Talbot, The Technology Review, 2015. 
-* [Protocol: Control After Decentralization](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ProtocolPower.pdf), A. Galloway, MIT Press, 2010, Introduction.
+* [Protocol: Control After Decentralization](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ProtocolIntroduction.pdf), A. Galloway, MIT Press, 2010, Introduction.
 * [Discipline and Punish](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/DisciplineFoucault.pdf), M. Foucault, Random House, 1975.
 * [How Soylent and Oculus Could Fix The Prison System (A Thought Experiment)](http://maneatingrobot.com/96/prison-reform-via-soylent-and-oculus/), S. Snow, maneatingrobot.com, 2015
 
