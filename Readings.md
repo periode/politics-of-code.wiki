@@ -57,11 +57,10 @@
 ### Week 5 - 09/27
 #### Government Control
 
-* [Fighting ISIS Online](https://www.technologyreview.com/s/541801/fighting-isis-online/), D. Talbot, The Technology Review, 2015. 
 * [Protocol: Control After Decentralization](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ProtocolIntroduction.pdf), A. Galloway, MIT Press, 2010, Introduction.
+* [NSA Files Decoded](https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded#section/2), E. McCaskell, L. Poitras, The Guardian, 2013.
 * [Discipline and Punish](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/DisciplineFoucault.pdf), M. Foucault, Random House, 1975.
 * [Postscript on Control Societies](https://cidadeinseguranca.files.wordpress.com/2012/02/deleuze_control.pdf), G. Deleuze, October, Vol. 59, 1992.
-* [How Soylent and Oculus Could Fix The Prison System (A Thought Experiment)](http://maneatingrobot.com/96/prison-reform-via-soylent-and-oculus/), S. Snow, maneatingrobot.com, 2015
 
 ---
 
@@ -70,8 +69,8 @@
 
 * [Taking power through technology in the Arab Spring](http://www.aljazeera.com/indepth/opinion/2012/09/2012919115344299848.html), R. Srinivasan, Al-Jazeera, 2012 .
 * [Who Runs The Streets of New Orleans](http://www.nytimes.com/2015/08/02/magazine/who-runs-the-streets-of-new-orleans.html), D. Amsden, NY Times, 2015
-* [Beyond The Hashtag](http://pierredepaz.net/teaching/politics-of-code/readings/6-people/BeyondTheHashtags.pdf), D. Freelon, C. D. McIlwain, M. D. Clark, CMSI, 2016 
 * [Reverse Engineering Chinese Censorship](http://pierredepaz.net/teaching/politics-of-code/readings/6-people/ReverseEngineeringChineseCensorship.pdf), G. King, J. Pants, M. Roberts, Science, 2014.
+* [Exploring the Potential for Open-Source Self-Governance](http://pierredepaz.net/teaching/politics-of-code/readings/6-people/Efficasync.pdf), M. Mussman, https://sites.google.com/site/efficasync/, 2009.
 
 ---
 
