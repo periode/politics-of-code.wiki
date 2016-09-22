@@ -19,3 +19,4 @@
 * 2. [I/O: Submitting and Processing Forms](https://github.com/pierredepaz/politics-of-code/wiki/2.-I-O:-Forms)
 * 3. [Updating your server to add a new project](https://github.com/pierredepaz/politics-of-code/wiki/2.-Add-a-project-to-your-remote-machine)
 * 3. [Installing MongoDB](https://github.com/pierredepaz/politics-of-code/wiki/3.-Installing-Running-Databases)
+* 5. [Setting up Twitter credentials for a Twitter bot](https://github.com/pierredepaz/politics-of-code/wiki/5.-Setting-up-a-Twitter-bot)
