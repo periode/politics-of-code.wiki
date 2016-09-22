@@ -43,14 +43,14 @@
 ### Week 6 - 10/06
 #### Popular Organization
 
-- Real-time communication: Introduction to sockets.io
+- Real-time communication with peer.js
 
 ---
 
 ### Week 7 - 10/13
 #### Midterm Presentations
 
-- Real-time communication with peer.js
+- Introduction to Chrome Extensions
 
 ---
 
@@ -79,7 +79,7 @@
 ### Week 10 - 11/10
 #### Economics - Labor
 
-- Introduction to Chrome Extensions
+- Work Session
 
 ---
 
@@ -105,7 +105,7 @@
 ### Week 14 - 12/08
 #### User-testing
 
-* Regular Lab
+- Work Session
 
 ---
 
