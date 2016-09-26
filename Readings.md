@@ -58,7 +58,7 @@
 #### Government Control
 
 * [Protocol: Control After Decentralization](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ProtocolIntroduction.pdf), A. Galloway, MIT Press, 2010, Introduction.
-* [NSA Files Decoded](https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded#section/2), E. McCaskell, L. Poitras, The Guardian, 2013.
+* [NSA Files Decoded](https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded), E. McCaskell, L. Poitras, The Guardian, 2013.
 * [Discipline and Punish](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/DisciplineFoucault.pdf), M. Foucault, Random House, 1975.
 * [Postscript on Control Societies](https://cidadeinseguranca.files.wordpress.com/2012/02/deleuze_control.pdf), G. Deleuze, October, Vol. 59, 1992.
 
