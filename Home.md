@@ -14,7 +14,7 @@ Here, you'll find:
 * Examples of projects/people/events related/related to political software. (cf. the sidebar)
 
 
-### Guidelines for project submissions and presentations:
+### Guidelines for project submissions:
 
 Project Submissions (per person):
 
@@ -26,8 +26,7 @@ Project Submissions (per person):
 	c. a text file with the URL where i can find the project
 
 
-Project Presentations:
-
+### Project Presentations:
 
 1. What is the problem you wanted to address?
 
@@ -38,3 +37,19 @@ Project Presentations:
 4. Show the code (or the coolest parts of the code) (everyone in the group explains something)
 
 5. How did it go when you tested it with someone else?
+
+
+### Midterm Presentation
+
+- You’ve found a problem
+	- You’ve researched that problem
+	- You’ve researched the existing solutions
+
+- You’re offering a solution
+	- Adding to an existing solution? Modifying an existing one? Offering a new one?
+
+- You have a plan for the technical aspects of what it looks like
+	- You’ve laid out every step and you’ve googled how to do every step.
+
+- You have a plan for a user-experience
+	- starting point for the user, encounter with your project, thought process, result
