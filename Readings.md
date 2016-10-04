@@ -78,6 +78,7 @@
 #### Midterm Presentations
 
 * [Public and Counterpublics](http://pierredepaz.net/teaching/politics-of-code/readings/7-midterms/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
+* [Places To Intervene In A System](http://pierredepaz.net/teaching/politics-of-code/readings/7-midterms/LeveragePoints.pdf), D. Meadows, Sustainability Institute, 
 
 ---
 
