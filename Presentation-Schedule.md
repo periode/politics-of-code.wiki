@@ -18,8 +18,8 @@
 4. 09/27
 5. 10/04 - Chuksy (Tor Browser)
 6. 10/11 - **MIDTERM**
-7. 10/18 - Yana (WhatsApp)
-8. 10/25 - **FALL BREAK**
+7. 10/18 - **FALL BREAK**
+8. 10/25 - Yana (WhatsApp)
 9. 11/01 - Lama (Tumblr)
 10. 11/08 – Isabelle (Spotify)
 11. 11/15 - Arantza (Facebook)
