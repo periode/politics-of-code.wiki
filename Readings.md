@@ -5,8 +5,8 @@
 * [Week 4](#week-4---0920) - Modeling Society
 * [Week 5](#week-5---0927) - Government Control
 * [Week 6](#week-6---1004) - Popular Organization
-* [Week 7](#week-7---1011) - Publics (Midterm)
-* [Week 8](#week-8---1018) - Social Networks
+* [Week 7](#week-7---1011) - Social Networks
+* [Week 8](#week-8---1018) - Publics (Midterm)
 * [Week 9](#week-9---1101) - Self-Representation
 * [Week 10](#week-10---1108) - Labor
 * [Week 11](#week-11---1115) - Ownership
@@ -75,20 +75,20 @@
 ---
 
 ### Week 7 - 10/11
-#### Midterm Presentations
-
-* [Public and Counterpublics](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/7-midterm/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
-* [Places To Intervene In A System](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/7-midterm/LeveragePoints.pdf), D. Meadows, Sustainability Institute, 
-
----
-
-### Week 8 - 10/18
 #### Social Networks
 
 * [Manufacturing Consent: The Political Economy Of The Mass Media](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
 *  [Timeline Algorithms](http://inessential.com/2014/09/16/timeline_algorithms), B. Simmons, inessential.com 
 * [The Majority Illusion in Social Networks](http://pierredepaz.net/teaching/politics-of-code/readings/8-networks/TheMajorityIllusion.pdf), K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
+
+---
+
+### Week 8 - 10/18
+#### Systems and Publics (Midterm)
+
+* [Public and Counterpublics](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/7-midterm/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
+* [Places To Intervene In A System](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/7-midterm/LeveragePoints.pdf), D. Meadows, Sustainability Institute, 1999.
 
 ---
 
