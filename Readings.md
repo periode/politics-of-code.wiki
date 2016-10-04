@@ -21,25 +21,25 @@
 ### Week 1 - 08/30
 #### Introduction
 
-* [Electronic Civil Disobedience](http://pierredepaz.net/teaching/politics-of-code/readings/1-intro/ElectronicCivilDisobedience.pdf), CAE, Printed Matter, 1994.
+* [Electronic Civil Disobedience](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/01-intro/ElectronicCivilDisobedience.pdf), CAE, Printed Matter, 1994.
 
 ---
 
 ### Week 2 - 09/06
 #### Public Space
 
-* [Code/Space: Software and the everyday life](http://pierredepaz.net/teaching/politics-of-code/readings/2-space/CodeSpace.pdf), R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
-* [The Practice of Everyday Life](http://pierredepaz.net/teaching/politics-of-code/readings/2-space/ThePracticeOfEverydayLife.pdf), Michel de Certeau, University of California Press, 2011, Chap. 7.
-* [The Public Sphere](http://pierredepaz.net/teaching/politics-of-code/readings/2-space/ThePublicSphere.pdf),  Jürgen Habermas, New German Critique, 1964.
+* [Code/Space: Software and the everyday life](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/CodeSpace.pdf), R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
+* [The Practice of Everyday Life](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/ThePracticeOfEverydayLife.pdf), Michel de Certeau, University of California Press, 2011, Chap. 7.
+* [The Public Sphere](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/ThePublicSphere.pdf),  Jürgen Habermas, New German Critique, 1964.
 
 ---
 
 ### Week 3 - 09/13
 #### Software Biases
 
-* [How Computer Systems Embody Values](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/HowComputerSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
+* [How Computer Systems Embody Values](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/03-bias/HowComputerSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
 * [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), J. Angwin, J. Larson, S. Mattu, L. Kirchner, ProPublica, 2016.
-* [Remediation: Understanding New Media](http://pierredepaz.net/teaching/politics-of-code/readings/3-bias/Remediation.pdf), J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
+* [Remediation: Understanding New Media](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/03-bias/Remediation.pdf), J. D. Bolter, R. Grusin, Johns Hopkins University Press, 1998.
 * [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
 
 ---
@@ -47,19 +47,19 @@
 ### Week 4 - 09/20
 #### Modeling Society
 
-* [Modeling Civil Violence: An Agent-Based Computational Approach](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/ModelingCivilViolence.pdf),  J. Epstein, Proceedings of National Academy of Science, 2002.
-* [Games Of Empire: Global Capitalism and Video Games](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/GamesOfEmpire.pdf), N. Dyer-Witherford and G. de Peuter, University of Minnesota Press, 2009, Introduction.
-* [Dumb People, Smart Objects: The Sims and the Distributed Self](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/DumbPeopleSmartObjects.pdf), J. Tirrell, Phi- losophy of Computer Games, 2012
-* [The Rhetoric of Videogames](http://pierredepaz.net/teaching/politics-of-code/readings/4-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
+* [Modeling Civil Violence: An Agent-Based Computational Approach](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/ModelingCivilViolence.pdf),  J. Epstein, Proceedings of National Academy of Science, 2002.
+* [Games Of Empire: Global Capitalism and Video Games](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/GamesOfEmpire.pdf), N. Dyer-Witherford and G. de Peuter, University of Minnesota Press, 2009, Introduction.
+* [Dumb People, Smart Objects: The Sims and the Distributed Self](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/DumbPeopleSmartObjects.pdf), J. Tirrell, Phi- losophy of Computer Games, 2012
+* [The Rhetoric of Videogames](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
 
 ---
 
 ### Week 5 - 09/27
 #### Government Control
 
-* [Protocol: Control After Decentralization](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ProtocolIntroduction.pdf), A. Galloway, MIT Press, 2010, Introduction.
+* [Protocol: Control After Decentralization](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/05-government/ProtocolIntroduction.pdf), A. Galloway, MIT Press, 2010, Introduction.
 * [NSA Files Decoded](https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded), E. McCaskell, L. Poitras, The Guardian, 2013.
-* [Discipline and Punish](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/DisciplineFoucault.pdf), M. Foucault, Random House, 1975.
+* [Discipline and Punish](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/05-government/DisciplineFoucault.pdf), M. Foucault, Random House, 1975.
 * [Postscript on Control Societies](https://cidadeinseguranca.files.wordpress.com/2012/02/deleuze_control.pdf), G. Deleuze, October, Vol. 59, 1992.
 
 ---
@@ -69,36 +69,36 @@
 
 * [Taking power through technology in the Arab Spring](http://www.aljazeera.com/indepth/opinion/2012/09/2012919115344299848.html), R. Srinivasan, Al-Jazeera, 2012 .
 * [Who Runs The Streets of New Orleans](http://www.nytimes.com/2015/08/02/magazine/who-runs-the-streets-of-new-orleans.html), D. Amsden, NY Times, 2015
-* [Reverse Engineering Chinese Censorship](http://pierredepaz.net/teaching/politics-of-code/readings/6-people/ReverseEngineeringChineseCensorship.pdf), G. King, J. Pants, M. Roberts, Science, 2014.
-* [Exploring the Potential for Open-Source Self-Governance](http://pierredepaz.net/teaching/politics-of-code/readings/6-people/Efficasync.pdf), M. Mussman, https://sites.google.com/site/efficasync/, 2009.
+* [Reverse Engineering Chinese Censorship](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/06-people/ReverseEngineeringChineseCensorship.pdf), G. King, J. Pants, M. Roberts, Science, 2014.
+* [Exploring the Potential for Open-Source Self-Governance](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/06-people/Efficasync.pdf), M. Mussman, https://sites.google.com/site/efficasync/, 2009.
 
 ---
 
 ### Week 7 - 10/11
 #### Social Networks
 
-* [Manufacturing Consent: The Political Economy Of The Mass Media](http://pierredepaz.net/teaching/politics-of-code/readings/5-government/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
+* [Manufacturing Consent: The Political Economy Of The Mass Media](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
 *  [Timeline Algorithms](http://inessential.com/2014/09/16/timeline_algorithms), B. Simmons, inessential.com 
-* [The Majority Illusion in Social Networks](http://pierredepaz.net/teaching/politics-of-code/readings/8-networks/TheMajorityIllusion.pdf), K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
+* [The Majority Illusion in Social Networks](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/TheMajorityIllusion.pdf), K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
 
 ---
 
 ### Week 8 - 10/18
 #### Systems and Publics (Midterm)
 
-* [Public and Counterpublics](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/7-midterm/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
-* [Places To Intervene In A System](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/7-midterm/LeveragePoints.pdf), D. Meadows, Sustainability Institute, 1999.
+* [Public and Counterpublics](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/07-midterm/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
+* [Places To Intervene In A System](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/07-midterm/LeveragePoints.pdf), D. Meadows, Sustainability Institute, 1999.
 
 ---
 
 ### Week 9 - 11/01
 #### Self-Representation
 
-* [Computer Power and Human Reason](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/ObjectsOfIntenseFeeling.pdf),  J. Weizenbaum, W. H. Freeman, 1976. Introduction.
-* [Objects of Intense Feeling: The Case of the Twitter API](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/ObjectsOfIntenseFeeling.pdf),  A. O’Connell, Computational Culture, 2013.
+* [Computer Power and Human Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976. Introduction.
+* [Objects of Intense Feeling: The Case of the Twitter API](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ObjectsOfIntenseFeeling.pdf),  A. O’Connell, Computational Culture, 2013.
 * [The HR Person at Your Next Job Might Actually Be a Bot] (https://www.technologyreview.com/s/602068/the-hr-person-at-your-next-job-may-actually-be-a-bot/), W. Knight, The Technology Review, 2016.
-* [Missing Masses](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/MissingMasses_Latour.pdf), B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
+* [Missing Masses](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/MissingMasses_Latour.pdf), B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992
 
 ---
 
@@ -108,14 +108,14 @@
 * [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
 * [The Ladies Vanish](http://thenewinquiry.com/essays/the-ladies-vanish/),  S. Wen, The New Inquiry, 2014.
 * [Designs For A New World](http://www.e-flux.com/journal/designs-for-a-new-world/), M. Wark, e-flux, 2014.
-* [The Managed Heart: Commercialization of Human Feeling](http://pierredepaz.net/teaching/politics-of-code/readings/9-self/FeelingManagement.pdf), A. R. Hoschild, University of California Press, 2012.
+* [The Managed Heart: Commercialization of Human Feeling](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/10-labor/FeelingManagement.pdf), A. R. Hoschild, University of California Press, 2012.
 
 ---
 
 ### Week 11 - 11/15
 #### Economics - Ownership
 
-* [Discourse on The Origins of Inequality](http://pierredepaz.net/teaching/politics-of-code/readings/10-ownership/DiscourseOnInequality.pdf), J.-J. Rousseau, 1754.
+* [Discourse on The Origins of Inequality](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/11-ownership/DiscourseOnInequality.pdf), J.-J. Rousseau, 1754.
 * [The Wealth Of Networks](http://www.benkler.org/Benkler_Wealth_Of_Networks_Chapter_1.pdf), Y. Benkler, benkler.org, 2006. 
 * [RoboCorp](https://aeon.co/essays/are-we-ready-for-companies-that-run-themselves), D. Z. Morris, Aeon, 2015.
 * [Ethereum, Freenet or Skynet?](https://blog.p2pfoundation.net/ethereum-freenet-or-skynet/2014/11/19), P. De Filippi, 2014.
@@ -125,9 +125,9 @@
 ### Week 12 - 11/22
 #### Semiotics
 
-* [Speaking Code: Coding as Aesthetic and Political Expression](http://pierredepaz.net/teaching/politics-of-code/readings/13-expressive/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
+* [Speaking Code: Coding as Aesthetic and Political Expression]((https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
 * [Null Programs and the Uninscribed](http://esoteric.codes/post/125932746558/null-programs-and-the-uninscribed), D. Temkin, esoteric.codes, 2015.
-* [Protected Mode](http://pierredepaz.net/teaching/politics-of-code/readings/13-expressive/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
+* [Protected Mode]((https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
 * [Human And Machine Sign Systems](http://conferences.idealliance.org/extreme/html/2002/Piez01/EML2002Piez01.html), W. Piez, Proceedings of Extreme Markup Languages, 2002.
 
 ---
@@ -135,8 +135,8 @@
 ### Week 13 - 11/29
 #### Ecology
 
-* [The Tragedy of the Commons](http://pierredepaz.net/teaching/politics-of-code/readings/12-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
-* [An Empirical Study of Practitioners' Perspectives on Green Software Engineering](http://pierredepaz.net/teaching/politics-of-code/readings/12-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
+* [The Tragedy of the Commons]((https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
+* [An Empirical Study of Practitioners' Perspectives on Green Software Engineering]((https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
 * [What Can A Technologist Do About Climate Change?](http://worrydream.com/ClimateChange/), B. Victor,  worrydream.com
 * [The Environmental Toll of a Netflix Binge] (http://www.theatlantic.com/technology/archive/2015/12/there-are-no-clean-clouds/420744/), I. Burrington, The Atlantic, 2015.
 
