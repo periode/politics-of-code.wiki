@@ -48,22 +48,21 @@
 ---
 
 ### Week 7 - 10/13
-#### Midterm Presentations
+#### Social Networks
 
-- Introduction to Chrome Extensions
+- Monitoring communications: Introduction to Natural Language Processing with Python
 
 ---
 
-### 10/20
-#### No Classes - Midterm week
-
+### Week 8 - 10/20
+#### Midterm week
 
 ---
 
 ### Week 8 - 10/27
-#### Social Networks
+#### Return from Fall Break
 
-- Monitoring communications: Introduction to Natural Language Processing with Python (1)
+- Work Session
 
 
 ---
@@ -71,7 +70,7 @@
 ### Week 9 - 11/03
 #### Self-Representation
 
-- Estimating emotion: Introduction to Natural Language Processing with Python (2)
+- Estimating emotion: Introduction to Sentiment Analysis with JavaScript
 - Working with APIs: Emotion API and Personality Insights
 
 ---
@@ -86,7 +85,7 @@
 ### Week 11 - 11/17
 #### Economics - Ownership
 
-- Open Session (Augmented Reality/Virtual Reality in Unity?)
+- Intro to Blockchain / Ethereum
 
 ---
 
