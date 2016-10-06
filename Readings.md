@@ -78,8 +78,8 @@
 #### Social Networks
 
 * [Manufacturing Consent: The Political Economy Of The Mass Media](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
+*  [What Facebook Knows](https://www.technologyreview.com/s/428150/what-facebook-knows/), T. Simonite, technologyreview.org, 2012 
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
-*  [Timeline Algorithms](http://inessential.com/2014/09/16/timeline_algorithms), B. Simmons, inessential.com 
 * [The Majority Illusion in Social Networks](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/TheMajorityIllusion.pdf), K. Lerman, X. Yan, X.-Z. Wu, arXiv.org
 
 ---
