@@ -95,7 +95,7 @@
 ### Week 9 - 11/01
 #### Self-Representation
 
-* [Computer Power and Human Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976. Introduction.
+* [Computer Power and Human Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976.
 * [A Cyborg Manifesto](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/MissingMasses_Latour.pdf),  D. Haraway, Routledge, 1990.
 * [AI's Language Problem] (https://www.technologyreview.com/s/602094/ais-language-problem/), W. Knight, The Technology Review, 2016.
 * [Missing Masses](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/MissingMasses_Latour.pdf), B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992.
