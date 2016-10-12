@@ -4,7 +4,7 @@
 * Abhi (Uber)
 * Yana (WhatsApp)
 * Arantza (Facebook)
-* Lama (Tumblr)
+* Lama (BuzzFeed)
 * María (YouTube)
 * Khaled (Sgt. Star)
 * Chuksy (Tor Browser)
