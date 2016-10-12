@@ -20,7 +20,7 @@
 6. 10/11 - Yana (WhatsApp)
 7. 10/18 - **MIDTERM**
 8. 10/25 - **FALL BREAK**
-9. 11/01 - Lama (Tumblr)
+9. 11/01 - Lama (BuzzFeed)
 10. 11/08 – Isabelle (Spotify)
 11. 11/15 - Arantza (Facebook)
 12. 11/22 - María (YouTube)
