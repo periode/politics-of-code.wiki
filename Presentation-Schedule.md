@@ -1,6 +1,6 @@
 ### Presenters and their topics
 * add your name here and your presentation topic!
-* Isabelle (Spotify)
+* Isabelle (Soundcloud)
 * Abhi (Uber)
 * Yana (WhatsApp)
 * Arantza (Facebook)
