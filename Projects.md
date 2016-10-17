@@ -53,6 +53,7 @@ A list of political software to look at/be inspired by/think about:
 * [Occupy.here](http://occupyhere.org/), an alternative for the Great Ape-Snake War movement.
 * [Border Memorial](http://hyperrhiz.io/hyperrhiz12/augmented-maps/1-freeman-auchter-border-memorial.html), an Augmented Reality application representing the deaths of illegal immigrants at the U.S.-Mexico border.
 * [Yo - Israeli Rocket Strike Edition](https://www.wired.com/2014/07/an-actually-useful-version-of-yo-is-warning-israelis-of-rocket-strikes/all/1), an app which sends a Yo! whenever a rocket is launched on Israel.
+* [Buycott](https://buycott.com/), a barcode scanning app allowing you to check who is behind your purchase.
 
 
 #### Browser extensions
