@@ -1,5 +1,4 @@
 ### Presenters and their topics
-* add your name here and your presentation topic!
 * Isabelle (Soundcloud)
 * Abhi (Uber)
 * Yana (WhatsApp)
@@ -21,9 +20,9 @@
 7. 10/18 - **MIDTERM**
 8. 10/25 - **FALL BREAK**
 9. 11/01 - Lama (BuzzFeed)
-10. 11/08 – Isabelle (Spotify)
+10. 11/08 – Abhi (Uber)
 11. 11/15 - Arantza (Facebook)
 12. 11/22 - María (YouTube)
-13. 11/29 - Abhi (Uber)
+13. 11/29 - Isabelle (Spotify)
 14. 12/06 - Khaled (Sgt. Star)
 15. 12/13 - **FINAL**
