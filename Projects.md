@@ -16,6 +16,7 @@ A list of political software to look at/be inspired by/think about:
 * [DoNotPay](http://www.donotpay.co.uk/signup.php), a bot which helps people contest unjust fines.
 
 ## Network software/websites
+* [Promise Tracker](http://promisetracker.org/), a mobile web app to allow communities to collect data about issues they consider pressing and use it as a starting point to negotiate with their elected representatives.
 * [FloodNet](http://www.thing.net/~rdom/ecd/ZapTact.html), a first implementation of Electronic Civil Disobedience.
 * [Transborder Immigrant Tool](https://post.thing.net/node/1642), mapping water points on the U.S.-Mexico border.
 * [Google Will Eat Itself](http://gwei.org/index.php), an attempt at out-smarting AdSense.
