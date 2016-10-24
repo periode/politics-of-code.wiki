@@ -108,7 +108,7 @@
 * [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
 * [The Ladies Vanish](http://thenewinquiry.com/essays/the-ladies-vanish/),  S. Wen, The New Inquiry, 2014.
 * [Designs For A New World](http://www.e-flux.com/journal/designs-for-a-new-world/), M. Wark, e-flux, 2014.
-* [The Managed Heart: Commercialization of Human Feeling](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/10-labor/FeelingManagement.pdf), A. R. Hoschild, University of California Press, 2012.
+* [Crash: How Computers Are Setting Us Up For Disaster](https://www.theguardian.com/technology/2016/oct/11/crash-how-computers-are-setting-us-up-disaster), Tim Harford, The Guardian, 2016.
 
 ---
 
@@ -125,9 +125,9 @@
 ### Week 12 - 11/22
 #### Semiotics
 
-* [Speaking Code: Coding as Aesthetic and Political Expression]((https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
+* [Speaking Code: Coding as Aesthetic and Political Expression](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
 * [Null Programs and the Uninscribed](http://esoteric.codes/post/125932746558/null-programs-and-the-uninscribed), D. Temkin, esoteric.codes, 2015.
-* [Protected Mode]((https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
+* [Protected Mode](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
 * [Human And Machine Sign Systems](http://conferences.idealliance.org/extreme/html/2002/Piez01/EML2002Piez01.html), W. Piez, Proceedings of Extreme Markup Languages, 2002.
 
 ---
@@ -135,7 +135,7 @@
 ### Week 13 - 11/29
 #### Ecology
 
-* [The Tragedy of the Commons]((https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
+* [The Tragedy of the Commons](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
 * [An Empirical Study of Practitioners' Perspectives on Green Software Engineering](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
 * [What Can A Technologist Do About Climate Change?](http://worrydream.com/ClimateChange/), B. Victor,  worrydream.com
 * [The Environmental Toll of a Netflix Binge] (http://www.theatlantic.com/technology/archive/2015/12/there-are-no-clean-clouds/420744/), I. Burrington, The Atlantic, 2015.
