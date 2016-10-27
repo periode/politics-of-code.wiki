@@ -107,8 +107,8 @@
 
 * [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
 * [The Ladies Vanish](http://thenewinquiry.com/essays/the-ladies-vanish/),  S. Wen, The New Inquiry, 2014.
-* [Designs For A New World](http://www.e-flux.com/journal/designs-for-a-new-world/), M. Wark, e-flux, 2014.
-* [Crash: How Computers Are Setting Us Up For Disaster](https://www.theguardian.com/technology/2016/oct/11/crash-how-computers-are-setting-us-up-disaster), Tim Harford, The Guardian, 2016.
+* [How Technology Is Destroying Jobs](https://www.technologyreview.com/s/515926/how-technology-is-destroying-jobs/), D. Rotman, The Technology Review, 2013.
+* [Crash: How Computers Are Setting Us Up For Disaster](https://www.theguardian.com/technology/2016/oct/11/crash-how-computers-are-setting-us-up-disaster), T. Harford, The Guardian, 2016.
 
 ---
 
