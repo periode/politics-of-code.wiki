@@ -2,7 +2,7 @@
 * Isabelle (Soundcloud)
 * Abhi (Uber)
 * Yana (WhatsApp)
-* Arantza (Facebook)
+* Arantza (Snapchat)
 * Lama (BuzzFeed)
 * María (YouTube)
 * Khaled (Sgt. Star)
@@ -21,7 +21,7 @@
 8. 10/25 - **FALL BREAK**
 9. 11/01 - Lama (BuzzFeed)
 10. 11/08 – Abhi (Uber)
-11. 11/15 - Arantza (Facebook)
+11. 11/15 - Arantza (Snapchat)
 12. 11/22 - María (YouTube)
 13. 11/29 - Isabelle (Spotify)
 14. 12/06 - Khaled (Sgt. Star)
