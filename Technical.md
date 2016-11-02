@@ -21,6 +21,7 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 * [Programmable Web](http://www.programmableweb.com/) - A general hub for all things API-related.
 * [Simple HTML & CSS](http://www.htmlandcssbook.com/) - Getting up to speed on HTML & CSS.
 * [Mastering the Chrome Dev Tool](http://blog.teamtreehouse.com/mastering-developer-tools-console)
+* [Tor Browser User Manual](https://tb-manual.torproject.org/windows/en-US/) - How to use TOR
 
 ### JavaScript
 
