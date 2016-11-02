@@ -6,6 +6,8 @@
 
 **[Technical Documentation](https://github.com/pierredepaz/politics-of-code/wiki/Technical)**
 
+**[Bookmarks](https://github.com/pierredepaz/politics-of-code/wiki/Bookmarks)**
+
 **Resources**
 * [Projects](https://github.com/pierredepaz/politics-of-code/wiki/Projects)
 * [People](https://github.com/pierredepaz/politics-of-code/wiki/People)
