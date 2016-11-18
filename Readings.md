@@ -125,9 +125,9 @@
 ### Week 12 - 11/22
 #### Semiotics
 
-* [Speaking Code: Coding as Aesthetic and Political Expression](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
-* [Null Programs and the Uninscribed](http://esoteric.codes/post/125932746558/null-programs-and-the-uninscribed), D. Temkin, esoteric.codes, 2015.
-* [Protected Mode](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-expressive/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
+* [Speaking Code: Coding as Aesthetic and Political Expression](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
+* [10 PRINT CHR$(205.5+RND(1)); GOTO 10](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/10Print_Intro.pdf), N. Montfort, P. Baudoin, J. Bell, I. Bogost, J. Douglass, M. C. Marino, M. Mateas, C. Reas, M. Sample, N. Vawter, MIT Press, 2013.
+* [Protected Mode](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/ProtectedMode.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
 * [Human And Machine Sign Systems](http://conferences.idealliance.org/extreme/html/2002/Piez01/EML2002Piez01.html), W. Piez, Proceedings of Extreme Markup Languages, 2002.
 
 ---
@@ -135,8 +135,8 @@
 ### Week 13 - 11/29
 #### Ecology
 
-* [The Tragedy of the Commons](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
-* [An Empirical Study of Practitioners' Perspectives on Green Software Engineering](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
+* [The Tragedy of the Commons](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
+* [An Empirical Study of Practitioners' Perspectives on Green Software Engineering](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
 * [What Can A Technologist Do About Climate Change?](http://worrydream.com/ClimateChange/), B. Victor,  worrydream.com
 * [The Environmental Toll of a Netflix Binge] (http://www.theatlantic.com/technology/archive/2015/12/there-are-no-clean-clouds/420744/), I. Burrington, The Atlantic, 2015.
 
