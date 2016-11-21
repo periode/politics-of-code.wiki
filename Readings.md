@@ -126,7 +126,7 @@
 #### Semiotics
 
 * [10 PRINT CHR$(205.5+RND(1)); GOTO 10](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/10Print_Intro.pdf), N. Montfort, P. Baudoin, J. Bell, I. Bogost, J. Douglass, M. C. Marino, M. Mateas, C. Reas, M. Sample, N. Vawter, MIT Press, 2013.
-* [Speaking Code: Coding as Aesthetic and Political Expression](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 2.
+* [Speaking Code: Coding as Aesthetic and Political Expression](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 4.
 * [There Is No Software](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/ThereIsNoSoftware.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
 
 ---
