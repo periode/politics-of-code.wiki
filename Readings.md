@@ -137,7 +137,7 @@
 * [The Tragedy of the Commons](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
 * [An Empirical Study of Practitioners' Perspectives on Green Software Engineering](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
 * [What Can A Technologist Do About Climate Change?](http://worrydream.com/ClimateChange/), B. Victor,  worrydream.com
-* [The Environmental Toll of a Netflix Binge] (http://www.theatlantic.com/technology/archive/2015/12/there-are-no-clean-clouds/420744/), I. Burrington, The Atlantic, 2015.
+* [The Environmental Toll of a Netflix Binge] (http://www.greendatacenternews.org/articles/share/887198/), I. Burrington, The Atlantic, 2015.
 
 ---
 
