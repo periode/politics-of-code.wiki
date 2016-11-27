@@ -139,6 +139,10 @@
 * [Program Earth](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/ProgramEarth_Intro.pdf), J. Gabrys, University of Minnesota Press, 2016.
 * [The Environmental Toll of a Netflix Binge] (http://www.greendatacenternews.org/articles/share/887198/), I. Burrington, The Atlantic, 2015.
 
+ADDITIONAL RESOURCE
+
+* [What Can A Technologist Do About Climate Change?](http://worrydream.com/ClimateChange/), B.Victor, worrydream.com, 2015.
+
 ---
 
 ### Week 14 - 12/06
