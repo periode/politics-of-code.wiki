@@ -90,21 +90,25 @@
 
 ### Labor
 
+- [Bookmarks](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/10_labor.html)
 
 ---
 
 ### Ownership
 
+- [Bookmarks](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/11_ownership.html)
 
 ---
 
 ### Semiotics
 
+- [Bookmarks](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/12_semiotics.html)
 
 ---
 
 ### Ecology
 
+- [Bookmarks](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/13_ecology.html)
 
 ---
 
