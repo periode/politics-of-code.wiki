@@ -1,6 +1,6 @@
 Welcome to the Politics Of Code wiki!
 
-**First things first**, [here](http://pierredepaz.net/teaching/politics-of-code/PoliticsOfCode_Syllabus_2016.pdf) is the full syllabus.
+**First things first**, [here](http://pierredepaz.net/data/syllabus_poc.pdf) is the full syllabus.
 
 Here, you'll find:
 
