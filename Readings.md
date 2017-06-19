@@ -97,7 +97,7 @@
 
 * [Computer Power and Human Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976.
 * [A Cyborg Manifesto](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/CyborgManifesto.pdf),  D. Haraway, Routledge, 1990.
-* [AI's Language Problem] (https://www.technologyreview.com/s/602094/ais-language-problem/), W. Knight, The Technology Review, 2016.
+* [AI's Language Problem](https://www.technologyreview.com/s/602094/ais-language-problem/), W. Knight, The Technology Review, 2016.
 * [Missing Masses](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/MissingMasses_Latour.pdf), B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992.
 
 ---
@@ -137,7 +137,7 @@
 * [The Tragedy of the Commons](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/TragedyOfTheCommons.pdf), G. Harding, Science, 1968.
 * [An Empirical Study of Practitioners' Perspectives on Green Software Engineering](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/PerspectivesOnGreenSoftwareEngineering.pdf), ICSE, 2016.
 * [Program Earth](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/13-ecology/ProgramEarth_Intro.pdf), J. Gabrys, University of Minnesota Press, 2016.
-* [The Environmental Toll of a Netflix Binge] (http://www.greendatacenternews.org/articles/share/887198/), I. Burrington, The Atlantic, 2015.
+* [The Environmental Toll of a Netflix Binge](http://www.greendatacenternews.org/articles/share/887198/), I. Burrington, The Atlantic, 2015.
 
 ADDITIONAL RESOURCE
 
