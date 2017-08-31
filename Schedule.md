@@ -25,8 +25,7 @@
 #### Lab - 09/07
 
 * [On Tools](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf), Computer Power and Human Reason, Joseph Weizenbaum, W. H. Freeman, 1976.
-* * Server-side programming
-* * Blogs up
+* * Server-side programming in Javascript
 
 #### Homework
 * Post one or more ideas for a project on your blog
@@ -47,7 +46,7 @@
 #### Lab - 09/14
 
 * JavaScript - Forms
-* JavaScript - Databases
+* JavaScript - Data
 * Analyzing and designing an algorithm for housing allocation
 
 
@@ -65,6 +64,7 @@
 * [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
 
 #### Lecture - 09/19
+* Introduction to databases
 * Work session
 
 ---
@@ -97,7 +97,7 @@
 #### Lab - 10/05
 
 * JavaScript bot-making
-* JavaScript bot-tracing
+* JavaScript bot-tracing (regular expressions and NLP)
 
 #### Homework
 
@@ -114,7 +114,8 @@
 * [Exploring the Potential for Open-Source Self-Governance](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/06-people/Efficasync.pdf), M. Mussman, https://sites.google.com/site/efficasync/, 2009.
 
 #### Lab - 10/12
-- Work session.
+
+* Work session.
 
 ---
 
@@ -173,10 +174,16 @@
 
 ### Week 10 - Labor
 
+#### Lecture 11/14
 * [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
 * [The Ladies Vanish](http://thenewinquiry.com/essays/the-ladies-vanish/),  S. Wen, The New Inquiry, 2014.
 * [How Technology Is Destroying Jobs](https://www.technologyreview.com/s/515926/how-technology-is-destroying-jobs/), D. Rotman, The Technology Review, 2013.
 * [The Wealth of Networks](http://www.benkler.org/Benkler_Wealth_Of_Networks_Chapter_1.pdf), Y. Benkler, benkler.org, 2006.
+
+#### Lab - 11/16
+
+* Python - Natural Language Processing
+* Javascript - Sentiment Analysis
 
 ---
 
@@ -189,6 +196,9 @@
 * [Hacker Manifesto](), M. Wark, 2014.
 
 #### Lecture 11/23
+* Look at different copyright licenses
+* Blockchain/ ethereum
+* Work session.
 
 ---
 
@@ -203,7 +213,11 @@
 
 #### Lecture - 11/28
 
-* Creative Code
+* Reading and writing non-functional code.
+
+#### Homework
+
+* User-test your project and blog about it.
 
 ---
 
@@ -219,11 +233,7 @@
 
 #### Lab 12/07
 
-* Work session
-
-#### Homework
-
-* User-test your project and blog about it.
+* Work session.
 
 ---
 
