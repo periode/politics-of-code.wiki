@@ -12,6 +12,7 @@
 **Assignments**
 * [Project guidelines](https://github.com/pierredepaz/politics-of-code/wiki/Project-submission-guidelines)
 * [Essay guidelines](https://github.com/pierredepaz/politics-of-code/wiki/Essay-guidelines)
+
 **Resources**
 * [Projects](https://github.com/pierredepaz/politics-of-code/wiki/Projects)
 * [People](https://github.com/pierredepaz/politics-of-code/wiki/People)
