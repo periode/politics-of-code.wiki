@@ -1,13 +1,13 @@
 ### Project submission (per person):
 
-1. Your project NEEDS to be online on your website. If it's not hosted on your server, then have an .html on your webpage which links to it.
+1. Your project *needs* to be online on your website. If it's not hosted on your server, then have an .html on your webpage which links to it.
 2. Send me an archive file (.zip/.rar/etc) containing:
-	a. your write-up
-	b. the code of the project (front-end and back-end)
-	c. a text file with the URL where i can find the project
+	* your write-up
+	* the code of the project (front-end and back-end)
+	* a text file with the URL where i can find the project
 
 
-### Project Presentations:
+### Project presentation:
 
 1. What is the problem you wanted to address?
 
