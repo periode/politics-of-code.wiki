@@ -1,8 +1,6 @@
 **[Home](https://github.com/pierredepaz/politics-of-code/wiki)**
 
-**[Readings](https://github.com/pierredepaz/politics-of-code/wiki/Readings)**
-
-**[Workshop Schedule](https://github.com/pierredepaz/politics-of-code/wiki/Workshop-Schedule)**
+**[Schedule](https://github.com/pierredepaz/politics-of-code/wiki/Schedule)**
 
 **[Technical Documentation](https://github.com/pierredepaz/politics-of-code/wiki/Technical)**
 
