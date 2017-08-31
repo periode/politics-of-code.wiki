@@ -1,18 +1,18 @@
 ### Table of Contents
-* [Week 1](#week-1---0830) - Software and Humans
-* [Week 2](#week-2---0906) - Public Space/Physical Space
-* [Week 3](#week-3---0913) - Software Biases
-* [Week 4](#week-4---0920) - Modeling Society
-* [Week 5](#week-5---0927) - Government Control
-* [Week 6](#week-6---1004) - Popular Organization
-* [Week 7](#week-7---1011) - Publics (Midterm)
-* [Week 8](#week-8---1018) - Social Networks
-* [Week 9](#week-9---1101) - The Self
-* [Week 10](#week-10---1108) - Labor
-* [Week 11](#week-11---1115) - Ownership and property
-* [Week 12](#week-12---1122) - Semiotics
-* [Week 13](#week-13---1129) - Ecology
-* [Week 14](#week-14---1206) - Final Presentations
+* [Week 1](#week-1---introduction) - Introduction
+* [Week 2](#week-2---public-space) - Public Space/Physical Space
+* [Week 3](#week-3---software-biases) - Software Biases
+* [Week 4](#week-4---modeling-society) - Modeling Society
+* [Week 5](#week-5---government-control) - Government Control
+* [Week 6](#week-6---popular-organization) - Popular Organization
+* [Week 7](#week-7---midterm) - Publics (Midterm)
+* [Week 8](#week-8---social-networks) - Social Networks
+* [Week 9](#week-9---the-self) - The Self
+* [Week 10](#week-10---labor) - Labor
+* [Week 11](#week-11---ownership) - Ownership and property
+* [Week 12](#week-12---semiotics) - Semiotics
+* [Week 13](#week-13---ecology) - Ecology
+* [Week 14](#week-14---final) - Final Presentations
 
 ---
 
@@ -24,7 +24,7 @@
 
 #### Lab - 09/07
 
-* [On Tools](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf), Computer Power and Human Reason, Joseph Weizenbaum, W. H. Freeman, 1976.
+* **[On Tools](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf)**, Computer Power and Human Reason, Joseph Weizenbaum, W. H. Freeman, 1976.
 * * Server-side programming in Javascript
 
 #### Homework
@@ -39,7 +39,7 @@
 #### Lecture - 09/12
 
 * [Code/Space: Software and the everyday life](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/CodeSpace.pdf), R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
-* [The City Layer]()
+* **[The City Layer]()**
 * [The Practice of Everyday Life](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/ThePracticeOfEverydayLife.pdf), Michel de Certeau, University of California Press, 2011, Chap. 7.
 * [The Public Sphere](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/ThePublicSphere.pdf),  Jürgen Habermas, New German Critique, 1964.
 
@@ -73,7 +73,7 @@
 #### Lecture - 09/26
 
 * [Modeling Civil Violence: An Agent-Based Computational Approach](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/ModelingCivilViolence.pdf),  J. Epstein, Proceedings of National Academy of Science, 2002.
-* [Theories and Models](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/TheoriesAndModels.pdf), in Computer Power and Human Reason, Joseph Weizenbaum, W.H Freeman, 1976.
+* **[Theories and Models](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/TheoriesAndModels.pdf)**, in Computer Power and Human Reason, Joseph Weizenbaum, W.H Freeman, 1976.
 * [Dumb People, Smart Objects: The Sims and the Distributed Self](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/DumbPeopleSmartObjects.pdf), J. Tirrell, Phi- losophy of Computer Games, 2012
 * [The Rhetoric of Videogames](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
 
@@ -125,7 +125,7 @@
 
 * [Public and Counterpublics](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/07-midterm/PublicsAndCounterPublics.pdf), M. Warner, Quarterly Journal Of Speech 88, 2002.
 * [Places To Intervene In A System](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/07-midterm/LeveragePoints.pdf), D. Meadows, Sustainability Institute, 1999.
-* [CODE: The law of Cyberspace](), L. Lessig
+* **[CODE: The law of Cyberspace]()**, L. Lessig
 
 #### Lab - 10/19
 
@@ -144,8 +144,8 @@
 * [Manufacturing Consent: The Political Economy Of The Mass Media](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
 *  [What Facebook Knows](https://www.technologyreview.com/s/428150/what-facebook-knows/), T. Simonite, technologyreview.org, 2012 
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
-* [Infinite Distractions](), D. Pettman, Polity, 2016, Chap. 2.
-* [Engineering the Public: Big Data, Surveillance and Computational Politics](), Z. Tufekci, firstmonday.org, 2014.
+* **[Infinite Distractions]()**, D. Pettman, Polity, 2016, Chap. 2.
+* **[Engineering the Public: Big Data, Surveillance and Computational Politics]()**, Z. Tufekci, firstmonday.org, 2014.
 
 #### Lab - 11/02
 
@@ -160,7 +160,7 @@
 ### Week 9 - The Self
 
 #### Lecture - 11/07
-* [Computer Power and Human Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976.
+* **[Computer Power and Human Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf)**,  J. Weizenbaum, W. H. Freeman, 1976.
 * [A Cyborg Manifesto](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/CyborgManifesto.pdf),  D. Haraway, Routledge, 1990.
 * [AI's Language Problem](https://www.technologyreview.com/s/602094/ais-language-problem/), W. Knight, The Technology Review, 2016.
 * [Missing Masses](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/MissingMasses_Latour.pdf), B. Latour, Shaping Technology/Building Society: Studies in Sociotechnical Change, 1992.
@@ -178,7 +178,7 @@
 * [Uber’s Drivers: Information Asymmetries and Control in Dynamic Work](http://datasociety.net/output/ubers-drivers-information-asymmetries-and-control-in-dynamic-work/), A. Rosenblat, Data & Society, 2015 .
 * [The Ladies Vanish](http://thenewinquiry.com/essays/the-ladies-vanish/),  S. Wen, The New Inquiry, 2014.
 * [How Technology Is Destroying Jobs](https://www.technologyreview.com/s/515926/how-technology-is-destroying-jobs/), D. Rotman, The Technology Review, 2013.
-* [The Wealth of Networks](http://www.benkler.org/Benkler_Wealth_Of_Networks_Chapter_1.pdf), Y. Benkler, benkler.org, 2006.
+* **[The Wealth of Networks](http://www.benkler.org/Benkler_Wealth_Of_Networks_Chapter_1.pdf)**, Y. Benkler, benkler.org, 2006.
 
 #### Lab - 11/16
 
@@ -191,9 +191,9 @@
 
 #### Lecture - 11/21
 * [Discourse on The Origins of Inequality](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/11-ownership/DiscourseOnInequality.pdf), J.-J. Rousseau, 1754.
-* [Remix](), L. Lessig, remix.org, 2006. 
-* [Software Visions](), Wendy Chung, MIT Press, 2015.
-* [Hacker Manifesto](), M. Wark, 2014.
+* **[Remix]()**, L. Lessig, remix.org, 2006. 
+* **[Software Visions]()**, Wendy Chung, MIT Press, 2015.
+* **[Hacker Manifesto]()**, M. Wark, 2014.
 
 #### Lecture 11/23
 * Look at different copyright licenses
@@ -209,7 +209,7 @@
 * [10 PRINT CHR$(205.5+RND(1)); GOTO 10](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/10Print_Intro.pdf), N. Montfort, P. Baudoin, J. Bell, I. Bogost, J. Douglass, M. C. Marino, M. Mateas, C. Reas, M. Sample, N. Vawter, MIT Press, 2013.
 * [Speaking Code: Coding as Aesthetic and Political Expression](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 4.
 * [There Is No Software](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/ThereIsNoSoftware.pdf), F. Kittler, The Truth of The Technological World, Stanford University Press, 2014.
-* [Speech, Writing, Code: Three Worldviews](), N. Katherine Hayles, University of Chicago Press, 2005.
+* **[Speech, Writing, Code: Three Worldviews]()**, N. Katherine Hayles, University of Chicago Press, 2005.
 
 #### Lecture - 11/28
 
@@ -237,12 +237,12 @@
 
 ---
 
-### Week 14 -  Final
+### Week 14 - Final
 
 #### Lecture - 12/12
 
 * [On Disobedience](https://joi.ito.com/weblog/2016/03/21/on-disobedience.html), J. Ito, joi.ito.com, 2016.
-* [Computer Power and Human Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976, Chap. 10.
+* **[Against the Imperialism of Instrumental Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/09-self/ComputerPowerHumanReason.pdf)**,  J. Weizenbaum, W. H. Freeman, 1976, Chap. 10.
 
 #### Lab - 12/14
 
