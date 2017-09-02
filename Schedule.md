@@ -68,6 +68,10 @@ optional:
 * [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
 * [Keep Adding: On Kill Lists, Drone Warfare and the Politics of Databases](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/03-bias/Weber_DroneDatabases.pdf), in Environment and Planning D: Society and Space, Jutta Weber, 2015.
 
+optional 
+
+* [The Anxieties of Big Data](https://thenewinquiry.com/the-anxieties-of-big-data/), Kate Crawford, The New Inquiry, 2014.
+
 #### Lecture - 09/19
 * Introduction to databases
 * Work session
