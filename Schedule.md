@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Week 1](#week-1---introduction) - Introduction
-* [Week 2](#week-2---private-persons-/-public-space) - Private Persons / Public Space
+* [Week 2](#week-2---private-persons--public-space) - Private Persons / Public Space
 * [Week 3](#week-3---software-biases) - Software Biases
 * [Week 4](#week-4---modeling-society) - Modeling Society
 * [Week 5](#week-5---government-control) - Government Control
