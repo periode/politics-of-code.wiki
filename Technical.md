@@ -26,6 +26,8 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 
 ### JavaScript
 
+* [NodeJS Introduction](https://www.youtube.com/watch?v=pU9Q6oiQNd0&t=37s)
+* [Understanding Express](http://evanhahn.com/understanding-express/)
 * [Eloquent JavaScript](http://eloquentjavascript.net/) - Online book about the fundamentals of JavaScript
 * [Essential JavaScript](https://www.codecademy.com/learn/javascript) - Online course on Codeacademy
 * [PhantomJS](http://phantomjs.org/) - executing non-programmable interactions programmatically.
