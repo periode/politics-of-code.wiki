@@ -39,9 +39,9 @@
 #### Lecture - 09/12
 
 * [Code/Space: Software and the everyday life](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/CodeSpace.pdf), R. Kitchen and M. Dodge, MIT Press, 2011, Chap 2.
-* [On Software, or the persistence of visual knowledge](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/SoftwareVisualKnowledge.pdf), Wendy Hui Kyong Chun, Gray Room, 2004.
+* [On Software, or the persistence of visual knowledge](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/Software_VisualKnowledge.pdf), Wendy Hui Kyong Chun, Gray Room, 2004.
 * [A Declaration of Independence of Cyberspace](https://www.eff.org/cyberspace-independence), John Perry Barlow, EFF, 1996.
-* [Rethinking The Public Sphere](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/ThePublicSphere.pdf), Nancy Fraser, Social Text, 1990.
+* [Rethinking The Public Sphere](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/02-space/Fraser_RethinkingPublicSphere.pdf), Nancy Fraser, Social Text, 1990.
 
 optional:
 
