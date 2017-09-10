@@ -12,6 +12,7 @@ Here you'll find a list of documentations, tutorials, libraries and tools for al
 * [wit.ai](http://wit.ai)
 * [RegEx Golf](http://www.regex.alf.nu/) - Testing your Regular Expression skillz.
 * [Tips for Git](http://www.alexkras.com/19-git-tips-for-everyday-use/) - Better Git use (Advanced)
+* [Windows Command Line](https://www.computerhope.com/issues/chusedos.htm), an introduction to the basic commands of Windows DOS.
 
 
 ### Web
