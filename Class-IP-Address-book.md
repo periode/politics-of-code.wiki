@@ -1,9 +1,10 @@
 ### IP Addresses for each server in the class
 
 
-- [text of url](http://url.com)
+- [Joaquin](http://139.59.30.233:8009/)
 
 - [Gabor](http://139.59.30.233:8002/)
+
 - [Han Su](http://139.59.30.233:8007/)
 
 
