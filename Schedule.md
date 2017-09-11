@@ -29,7 +29,7 @@
 
 #### Homework
 * Post one or more ideas for a project on your blog
-* * What kind of software could improve life on campus?
+* * What kind of software could improve life on campus/make a discussion happen about one of its aspects?
 * * How would you design and develop it?
 
 ---
