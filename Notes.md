@@ -1,0 +1,1 @@
+[week 2](https://github.com/pierredepaz/politics-of-code/tree/master/assets/notes/poc-2.txt) - public sphere, private persons
