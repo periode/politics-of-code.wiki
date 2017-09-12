@@ -97,6 +97,8 @@ optional
 
 ### Week 5 - Government Control
 
+#### SCREENING - Zero Days - 10/02 - 7:00pm
+
 #### Lecture - 10/03
 * [Protocol: Control After Decentralization](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/05-government/ProtocolIntroduction.pdf), A. Galloway, MIT Press, 2010, Introduction.
 * [NSA Files Decoded](https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded), E. McCaskell, L. Poitras, The Guardian, 2013.
@@ -200,6 +202,8 @@ optional
 
 ### Week 11 - Ownership
 
+#### SCREENING - The Internet's Own Boy - 10/20 - 7:00pm
+
 #### Lecture - 11/21
 * [Discourse on The Origins of Inequality](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/11-ownership/DiscourseOnInequality.pdf), J.-J. Rousseau, 1754.
 * [Intellectual Property](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/11-ownership/Lessig_IntellectualProperty.pdf), Lawrence Lessig, code-is-law.org, 2008. 
@@ -232,6 +236,8 @@ optional
 ---
 
 ### Week 13 - Ecology
+
+#### SCREENING - Hypernormalization - 10/04 - 7:00pm
 
 #### Lecture 12/05
 
