@@ -62,7 +62,14 @@ optional:
 
 ### Week 3 - Software Biases
 
+
 #### Lab - 09/16
+* Introduction to databases
+* Work session
+
+
+#### Lecture - 09/19
+
 * [How Computer Systems Embody Values](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/03-bias/HowComputerSystemsEmbodyValues.pdf), H. Nissenbaum, Computer, 2001. 
 * [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing), J. Angwin, J. Larson, S. Mattu, L. Kirchner, ProPublica, 2016.
 * [Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings](https://arxiv.org/pdf/1607.06520v1.pdf),  T. Bolukbasi, K.-W. Chang, et. al.,  arXiv.org, 2016.
@@ -71,10 +78,6 @@ optional:
 optional 
 
 * [The Anxieties of Big Data](https://thenewinquiry.com/the-anxieties-of-big-data/), Kate Crawford, The New Inquiry, 2014.
-
-#### Lecture - 09/19
-* Introduction to databases
-* Work session
 
 ---
 
