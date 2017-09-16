@@ -3,7 +3,7 @@
 
 - [Joaquin](http://139.59.30.233:8009/)
 
-- [Gabor](http://139.59.30.233:8002/)
+- [Gabor](http://gaborcsapo.com/pages/blog.html)
 
 - [Han Su](http://139.59.30.233:8007/)
 
