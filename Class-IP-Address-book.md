@@ -9,7 +9,7 @@
 
 - [Araz](http://139.59.30.233:8001/)
 
-- [Jihyun](https://guarded-depths-41539.herokuapp.com/)
+- [Jihyun](https://jihjihk.herokuapp.com/)
 
 - [Alia](http://139.59.30.233:8003/blog.html)
 
