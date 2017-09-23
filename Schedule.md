@@ -84,14 +84,14 @@ optional
 ### Week 4 - Modeling Society
 #### Lecture - 09/26
 
-* **Project presentation**
-
-#### Lab - 09/28
-
 * [Modeling Civil Violence: An Agent-Based Computational Approach](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/ModelingCivilViolence.pdf),  J. Epstein, Proceedings of National Academy of Science, 2002.
 * [Theories and Models](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/TheoriesAndModels.pdf), in Computer Power and Human Reason, Joseph Weizenbaum, W.H Freeman, 1976.
 * [Dumb People, Smart Objects: The Sims and the Distributed Self](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/DumbPeopleSmartObjects.pdf), J. Tirrell, Phi- losophy of Computer Games, 2012
 * [The Rhetoric of Videogames](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
+
+#### Lab - 09/28
+
+* **Project presentation**
 * Unity simulations
 
 #### Homework
