@@ -95,7 +95,7 @@ optional
 * Unity simulations
 
 #### Homework
-* Post a second idea for a group project on your blog
+* Post a second idea for a group project on your blog. Theme is: procedural rhetoric.
 ---
 
 ### Week 5 - Government Control
