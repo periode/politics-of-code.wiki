@@ -4,7 +4,7 @@
 * [Week 3](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/03_biases_2016.md) - Software Biases
 * [Week 4](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/04_modeling_2016.md) - Modeling Society
 * [Week 5](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/05_government_2016.md) - Government Control
-* [Week 6](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/06_popular_2017.md) - Popular Organization
+* [Week 6](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/06_people_2017.md) - Popular Organization
 * [Week 7](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/08_social_2016.md) - Social Networks
 * Week 8 - Publics (Midterm)
 * [Week 9](https://github.com/pierredepaz/politics-of-code/blob/master/assets/bookmarks/09_self_2016.md) - Self-Representation
