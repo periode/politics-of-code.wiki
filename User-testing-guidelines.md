@@ -1,5 +1,5 @@
 ## Setup for testers
-* Do at least 5 tests.
+* Do at least 5 tests with 5 different people.
 * The more members of the group can be there, the better.
 * Introduce your app in a very general way, then let the user interact with it.
 * You want the user to figure it out on her own. Start with a nudge in the right direction, then resist the impulse to guide them in the right track.
