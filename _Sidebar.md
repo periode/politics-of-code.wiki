@@ -6,6 +6,7 @@
 
 **[Bookmarks](https://github.com/pierredepaz/politics-of-code/wiki/Bookmarks)**
 
+**[User-testing](https://github.com/pierredepaz/politics-of-code/wiki/User-testing-guidelines)**
 
 **Assignments**
 * [Project guidelines](https://github.com/pierredepaz/politics-of-code/wiki/Project-submission-guidelines)
