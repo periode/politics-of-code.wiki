@@ -157,15 +157,15 @@ optional
 
 #### Lecture - 10/31
 
-* [Manufacturing Consent: The Political Economy Of The Mass Media](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/ManufacturingConsent.pdf), E. S. Herman and N. Chomsky, Pantheon, 2002, Chap 1. 
 *  [What Facebook Knows](https://www.technologyreview.com/s/428150/what-facebook-knows/), T. Simonite, technologyreview.org, 2012 
 * [Who Controls your Facebook Feed](http://www.slate.com/articles/technology/cover_story/2016/01/how_facebook_s_news_feed_algorithm_works.html), W. Oremus, Slate, 2016.
-* [The Will-To-Synchronize](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/ManufacturingConsent.pdf), in Infinite Distractions, Dominc Pettman, Polity, 2016.
+* [The Will-To-Synchronize](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/08-networks/TheWillToSynchronize.pdf), in Infinite Distractions, Dominc Pettman, Polity, 2016.
 * [The Male Gazed](https://modelviewculture.com/pieces/the-male-gazed), Kate Losse, Model View Culture, 2014.
 
 #### Lab - 11/02
 
-* Social networks with [peer.js](https://peerjs.com)
+* Guest lecture by Mahnaz Youssafzedeh.
+* Work session.
 
 #### Homework
 
