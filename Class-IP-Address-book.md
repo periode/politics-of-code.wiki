@@ -1,4 +1,4 @@
-### IP Addresses for each server in the class
+### Fall 2017
 
 
 - [Joaquin](http://139.59.30.233:8009/)
