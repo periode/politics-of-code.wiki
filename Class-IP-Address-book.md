@@ -5,7 +5,7 @@
 
 - [Gabor](http://gaborcsapo.com/pages/blog.html)
 
-- [Han Su](http://139.59.30.233:8007/)
+- [Han Su](http://hansu.studio/politicsofcode)
 
 - [Jihyun](https://jihjihk.herokuapp.com/)
 
