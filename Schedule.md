@@ -196,11 +196,12 @@ optional
 * [How Technology Is Destroying Jobs](https://www.technologyreview.com/s/515926/how-technology-is-destroying-jobs/), D. Rotman, The Technology Review, 2013.
 * [The Wealth of Networks](http://www.benkler.org/Benkler_Wealth_Of_Networks_Chapter_1.pdf), Y. Benkler, benkler.org, 2006.
 
+#### Blockchain workshop 11/15
+* 5pm-7pm IM Lab 
+
 #### Lab - 11/16
 
-* Python - Natural Language Processing
-* Javascript - Sentiment Analysis
-
+* Work session for your final projects
 ---
 
 ### Week 11 - Ownership
@@ -216,7 +217,7 @@ optional
 
 #### Lecture 11/23
 * Look at different copyright licenses
-* Blockchain/ ethereum
+* Blockchain / ethereum
 * Work session
 
 ---
