@@ -207,6 +207,8 @@ optional
 
 #### SCREENING - The Internet's Own Boy - 10/20 - 7:00pm
 
+#### Essay 2 topic due
+
 #### Lecture - 11/21
 * [Discourse on The Origins of Inequality](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/11-ownership/DiscourseOnInequality.pdf), J.-J. Rousseau, 1754.
 * [Intellectual Property](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/11-ownership/Lessig_IntellectualProperty.pdf), Lawrence Lessig, code-is-law.org, 2008. 
