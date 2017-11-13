@@ -216,8 +216,6 @@ optional
 * [The Coming War on General Computation](http://opentranscripts.org/transcript/coming-war-general-computation/), Cory Doctorow, Chaos Communication Congress, 2011.
 
 #### Lecture 11/23
-* Look at different copyright licenses
-* Blockchain / ethereum
 * Work session
 
 ---
