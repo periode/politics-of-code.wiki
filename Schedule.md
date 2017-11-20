@@ -240,7 +240,7 @@ optional
 
 ### Week 13 - Ecology
 
-#### SCREENING - Hypernormalization - 10/04 - 7:00pm
+#### SCREENING - Hypernormalization - 12/04 - 7:00pm
 
 #### Lecture 12/05
 
