@@ -47,6 +47,7 @@ A list of political software to look at/be inspired by/think about:
 * [Hell is Other People](http://hell.j38.net/), using the Foursquare API, this helps you avoid your friends.
 * [Avoid Humans](http://avoidhumans.com/), a similar project.
 * [Disputed Territories](http://opennews.kzhu.io/map-disputes/) - examination of the Google Maps interpretation of disputed territories.
+* [Sbbod](http://heek.in/sbbod/), a live visualization of the prices for the minerals that go into making consumer electronics.
 
 ## Mobile apps
 * [Reporter](http://feltron.com/Reporter.html), a critical look at personal data gathering. See its [creative writing component](https://backchannel.com/you-are-not-your-browser-history-cdff623a3b24#.1cf7aqz1g).
@@ -68,6 +69,7 @@ A list of political software to look at/be inspired by/think about:
 * [Citizen-ex](http://citizen-ex.com/), a recap of your digital citizenship.
 * [Ghostery](https://www.ghostery.com/our-solutions/ghostery-browser-extension/), lets you know what is tracking you on every webpage.
 * [Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/), removes the numbers from the Facebook website.
+
 
 ## Art projects
 * [Female Extension](http://www.artwarez.org/femext/content/femextEN.html), a performance around female artists on the Internet.
