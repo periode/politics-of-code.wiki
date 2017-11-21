@@ -224,13 +224,13 @@ optional
 
 #### Lab - 11/25
 
-* Reading and writing non-functional code.
-
-#### Lecture - 11/28
-
 * [10 PRINT CHR$(205.5+RND(1)); GOTO 10](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/10Print_Intro.pdf), N. Montfort, P. Baudoin, J. Bell, I. Bogost, J. Douglass, M. C. Marino, M. Mateas, C. Reas, M. Sample, N. Vawter, MIT Press, 2013.
 * [Speaking Code: Coding as Aesthetic and Political Expression](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/SpeakingCode.pdf), G. Cox, MIT Press, 2012,  Chap. 4.
 * [Speech, Writing, Code: Three Worldviews](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/12-semiotics/SpeechWritingCode.pdf), N. Katherine Hayles, University of Chicago Press, 2005.
+
+#### Lecture - 11/28
+
+* Reading and writing non-functional code.
 
 #### Homework
 
