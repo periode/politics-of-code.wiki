@@ -260,9 +260,12 @@ optional
 
 #### Lecture - 12/12
 
-* [On Disobedience](https://joi.ito.com/weblog/2016/03/21/on-disobedience.html), J. Ito, joi.ito.com, 2016.
-* [Against the Imperialism of Instrumental Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/14-final/AgainstTheImperialismOfInstrumentalReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976, Chap. 10.
 * Final presentations
+
+(optional)
+* [On Disobedience](https://joi.ito.com/weblog/2016/03/21/on-disobedience.html), J. Ito, joi.ito.com, 2016.
+* [Against the Imperialism of Instrumental Reason](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/AgainstTheImperialismOfInstrumentalReason.pdf),  J. Weizenbaum, W. H. Freeman, 1976, Chap. 10.
+
 
 #### Lab - 12/14
 
