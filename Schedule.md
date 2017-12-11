@@ -13,6 +13,7 @@
 * [Week 12](#week-12---semiotics) - Semiotics
 * [Week 13](#week-13---ecology) - Ecology
 * [Week 14](#week-14---final) - Final Presentations
+* [Week 15](#week-15---due-dates) - Due Dates
 
 ---
 
@@ -260,7 +261,7 @@ optional
 
 #### Lecture - 12/12
 
-* Final presentations
+* **[Final presentations](https://github.com/pierredepaz/politics-of-code/wiki/Project-submission-guidelines)
 
 (optional)
 * [On Disobedience](https://joi.ito.com/weblog/2016/03/21/on-disobedience.html), J. Ito, joi.ito.com, 2016.
@@ -270,3 +271,9 @@ optional
 #### Lab - 12/14
 
 * Class wrap-up
+
+### Week 15 - Last due dates
+
+#### Saturday - 12/16 - project submission due
+
+#### Thursday - 12/21 - essay submission due
