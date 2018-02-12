@@ -1,6 +1,7 @@
 A list of political software to look at/be inspired by/think about:
 
 ## Local Software
+* [Unfit-bit](http://www.unfitbits.com/), tricking the body monitoring.
 * [Greetings, Fellow Alienated Subjects of Late Capitalism](http://greetingsfellowalienatedsubjectoflatecapitalism.com/), a suite of ideas to expose and resist capitalist ideology.
 * [PhoneStory](http://phonestory.org/), a game about how phones are made.
 * [TrumpScript](https://github.com/samshadwell/TrumpScript), adapting radical political statements to programming languages.
@@ -17,6 +18,7 @@ A list of political software to look at/be inspired by/think about:
 * [DoNotPay](http://www.donotpay.co.uk/signup.php), a bot which helps people contest unjust fines.
 
 ## Network software/websites
+* [Institute of Human Obsolescence](http://speculative.capital/), when machines take over.
 * [Promise Tracker](http://promisetracker.org/), a mobile web app to allow communities to collect data about issues they consider pressing and use it as a starting point to negotiate with their elected representatives.
 * [FloodNet](http://www.thing.net/~rdom/ecd/ZapTact.html), a first implementation of Electronic Civil Disobedience.
 * [Transborder Immigrant Tool](https://post.thing.net/node/1642), mapping water points on the U.S.-Mexico border.
